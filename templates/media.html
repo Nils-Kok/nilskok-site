@@ -17,13 +17,6 @@
 <section class="pagehead">
   <h1 class="vh">Media and policy</h1>
 </section>
-<section class="block" id="policy-writing">
-  <h2>Policy writing</h2>
-  <p class="muted">Short pieces translating the research for Dutch policymakers, mostly in <i>ESB (Economisch Statistische Berichten)</i>. In Dutch.</p>
-  <ul class="newslist long" lang="nl">{% for r in popular %}
-    <li class="news"><time>{{ r.year }}</time><span><a href="{{ r.url or 'https://esb.nu/?s=' ~ (r.title|urlencode) }}">{{ r.title }}</a> <span class="outlet">{{ 'ESB' if 'Economisch' in r.outlet else r.outlet }}{% if r.coauthors %}, with {{ r.coauthors|join(', ') }}{% endif %}</span></span></li>{% endfor %}
-  </ul>
-</section>
 <section class="block">
   <h2>Coverage and interviews</h2>
 {% if media %}
@@ -31,5 +24,12 @@
 {% else %}
 <p class="muted">No coverage has been approved yet. New items are checked nightly and appear here after review.</p>
 {% endif %}
+</section>
+<section class="block" id="policy-writing">
+  <h2>Policy writing</h2>
+  <p class="muted">Short pieces translating the research for Dutch policymakers, mostly in <i>ESB (Economisch Statistische Berichten)</i>. In Dutch.</p>
+  <ul class="newslist long" lang="nl">{% for r in popular %}
+    <li class="news"><time>{{ r.year }}</time><span><a href="{{ r.url or 'https://esb.nu/?s=' ~ (r.title|urlencode) }}">{{ r.title }}</a> <span class="outlet">{{ 'ESB' if 'Economisch' in r.outlet else r.outlet }}{% if r.coauthors %}, with {{ r.coauthors|join(', ') }}{% endif %}</span></span></li>{% endfor %}
+  </ul>
 </section>
 {% endblock %}
