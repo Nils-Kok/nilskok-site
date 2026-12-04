@@ -35,6 +35,54 @@ engagements:
   city: Maastricht
   url: null
   note: Moderated sessions on transition risk, climate risk and healthy buildings; same day as Xudong Sun’s PhD defence. CHECK date.
+- date: '2025-09-16'
+  type: conference chair
+  event: IPE Real Assets Infrastructure & Natural Capital Global Conference & Awards 2025
+  city: Rotterdam
+  url: https://ipe.swoogo.com/real-assets-awards2025/programme
+  note: Chair confirmed in IPE programme.
+- date: '2024-06-23'
+  type: organiser
+  event: AREUEA International Conference 2024 (with the University of Curaçao)
+  city: Willemstad, Curaçao
+  url: https://www.areuea.org/2024-international-conferences
+  note: Co-organiser.
+- date: '2024-05-22'
+  type: conference chair
+  event: IPE Real Estate Global Conference & Awards 2024 (also host of the awards ceremony)
+  city: Madrid
+  url: https://ipe.swoogo.com/reawards2024/programme1
+  note: Chair confirmed in IPE programme.
+- date: '2023-09-14'
+  type: conference chair
+  event: IPE Real Assets & Infrastructure Global Investor Conference & Awards 2023
+  city: Amsterdam
+  url: https://ipe.swoogo.com/real-assets-awards2023/programme
+  note: Chair confirmed in IPE programme.
+- date: '2023-05-16'
+  type: conference chair
+  event: IPE Real Estate Global Conference & Awards 2023
+  city: Milan
+  url: https://ipe.swoogo.com/reawards2023/programme1
+  note: Chair confirmed in IPE programme.
+- date: '2022-10-13'
+  type: organiser
+  event: HealthBuild conference (first edition)
+  city: Venlo
+  url: null
+  note: 'Organiser. Exact date to check (LinkedIn post 17 Oct 2022: "last week").'
+- date: '2022-09-15'
+  type: conference chair
+  event: IPE Real Assets & Infrastructure Global Investor Conference & Awards 2022
+  city: Munich
+  url: https://ipe.swoogo.com/real-assets2022/programme
+  note: Chair confirmed in IPE programme.
+- date: '2020-09-01'
+  type: conference chair
+  event: IPE Real Estate Global Conference & Awards 2020
+  city: Online
+  url: https://ipe.swoogo.com/reawards2020/programme
+  note: Chair confirmed in IPE programme.
 academic_venues:
 - ASSA / AREUEA (annually)
 - NBER Summer Institute (Boston)

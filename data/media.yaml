@@ -82,6 +82,69 @@
   url: https://www.bnr.nl/gemist?date=2026-02-24&time=17:41:19
   lang: nl
   type: radio
+- date: '2024-07-30'
+  outlet: Het Financieele Dagblad
+  title: Rentestijging dwingt grote vastgoedbeleggers tot verkoop duizenden huizen
+  url: https://fd.nl/bedrijfsleven/1524725/rentestijging-dwingt-grote-vastgoedbeleggers-tot-verkoop-duizenden-huizen
+  lang: nl
+  type: article
+  verified: shared on LinkedIn; Nils confirmed
+- date: '2024-07-16'
+  outlet: BNR Nieuwsradio
+  title: Interview on large investors selling off Dutch rental housing
+  url: https://www.bnr.nl/gemist?date=16-07-2024&time=07-16-00
+  lang: nl
+  type: radio
+  verified: LinkedIn post
+- date: '2024-05-07'
+  outlet: BNR Nieuwsradio
+  title: Interview on CBS figures for the Dutch commercial real estate market
+  url: https://www.bnr.nl/gemist?date=07-05-2024&time=06-45-58
+  lang: nl
+  type: radio
+  verified: LinkedIn post
+- date: '2024-01-29'
+  outlet: BNR Nieuwsradio
+  title: Evergrande op rand van afgrond door piramidespel
+  url: https://www.bnr.nl/nieuws/economie/10538564/evergrande-op-rand-van-afgrond-door-piramidespel
+  lang: nl
+  type: article
+  verified: LinkedIn post
+- date: '2023-12-04'
+  outlet: BNR Nieuwsradio
+  title: Interview on Evergrande and the Chinese property sector
+  url: https://www.bnr.nl/gemist?date=04-12-2023&time=06-49-47
+  lang: nl
+  type: radio
+  verified: LinkedIn post
+- date: '2023-09-25'
+  outlet: BNR Nieuwsradio
+  title: Interview on the crisis in Chinese real estate (Country Garden, Evergrande)
+  url: https://www.bnr.nl/gemist?date=25-09-2023&time=16-35-00
+  lang: nl
+  type: radio
+  verified: LinkedIn post
+- date: '2023-08-07'
+  outlet: BNR Nieuwsradio
+  title: Grote vastgoedbeleggers moeten veel afschrijven door hogere rente
+  url: https://www.bnr.nl/nieuws/bouw-woningmarkt/10520197/grote-vastgoedbeleggers-moeten-veel-afschrijven-door-hogere-rente
+  lang: nl
+  type: article
+  verified: LinkedIn post
+- date: '2023-07-14'
+  outlet: BNR Nieuwsradio
+  title: Interview on working from home and office property values
+  url: https://www.bnr.nl/gemist?date=14-07-2023&time=09-35
+  lang: nl
+  type: radio
+  verified: LinkedIn post
+- date: '2023-03-30'
+  outlet: BNR Nieuwsradio
+  title: Kantoorbeleggers en financiers moeten hun borst natmaken
+  url: https://www.bnr.nl/nieuws/financieel/10508327/kantoorbeleggers-en-financiers-moeten-hun-borst-natmaken
+  lang: nl
+  type: article
+  verified: 'LinkedIn post: article and radio item'
 - date: '2022-11-28'
   outlet: Nieuwsuur
   title: Studio guest on affordable rents and capping prices in the free rental sector
@@ -89,3 +152,31 @@
   lang: nl
   type: tv
   verified: 'NPO episode page names Nils as studio guest. CHECK date: inferred from the episode topics, not stated on the page.'
+- date: '2022-02-23'
+  outlet: Het Financieele Dagblad
+  title: Onderverhuur en samenwonen kunnen woningtekort voor 'flink deel' oplossen
+  url: https://fd.nl/economie/1431081/onderverhuur-en-samenwonen-kunnen-woningtekort-voor-flink-deel-oplossen
+  lang: nl
+  type: article
+  verified: LinkedIn post; URL from Tweede Kamer questions
+- date: '2022-02-03'
+  outlet: BNR Nieuwsradio
+  title: Interview on the role of government in the Dutch housing crisis
+  url: null
+  lang: nl
+  type: radio
+  verified: LinkedIn post; no link found
+- date: '2021-10-08'
+  outlet: NRC
+  title: 'Opinion piece with Linde Kattenberg: subsidise home insulation for low-income owners instead of cutting the energy tax on gas'
+  url: null
+  lang: nl
+  type: opinion
+  verified: LinkedIn post; no link found
+- date: '2020-03-02'
+  outlet: Forbes
+  title: Everything you need to know about automated valuation models (AVMs) in real estate
+  url: https://www.forbes.com/sites/forbesrealestatecouncil/2020/03/02/everything-you-need-to-know-about-automated-valuation-models-avms-in-real-estate/
+  lang: en
+  type: article
+  verified: LinkedIn post
