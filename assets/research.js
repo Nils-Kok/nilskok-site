@@ -14,7 +14,7 @@
     if (p.kind === 'article') meta = `<cite>${esc(p.venue)}</cite>${p.volume ? ' ' + esc(p.volume) : ''}`;
     else if (p.stage === 'permanent_wp') meta = `${esc(p.venue)}, ${p.year}`;
     else meta = `<span class="tag t-${p.stage}">${esc(p.stage_label)}${p.round ? ', round ' + p.round : ''}</span>${p.venue ? ' <cite>' + esc(p.venue) + '</cite>' : ''}`;
-    return `<li class="paper"><a class="ptitle" href="${esc(p.link)}">${esc(p.title)}</a>
+    return `<li class="paper">${p.link ? `<a class="ptitle" href="${esc(p.link)}">${esc(p.title)}</a>` : `<span class="ptitle">${esc(p.title)}</span>`}
       <span class="pmeta">${meta}${p.authors ? `<span class="auth">${esc(p.authors)}</span>` : ''}</span></li>`;
   }
 
