@@ -10,7 +10,7 @@
     <h1 class="eyebrow-title">Research</h1>
     <p class="spot-label">Paper of the week</p>
     <blockquote class="headline">
-      <p><a href="{{ FP.link }}">{{ FP.title }}</a></p>
+      <p>{% if FP.link %}<a href="{{ FP.link }}">{{ FP.title }}</a>{% else %}{{ FP.title }}{% endif %}</p>
       <footer>{% if FP.stage == 'published' %}<cite>{{ FP.venue }}</cite>{% if FP.volume %} {{ FP.volume }}{% endif %}, {{ FP.year }}{% else %}{{ FP.stage_label }}{% if FP.venue %}, <cite>{{ FP.venue }}</cite>{% endif %}{% endif %}. {{ FP.authors[:1]|upper }}{{ FP.authors[1:] }}.</footer>
     </blockquote>
     {% if SPOT_NOTE %}<p class="gloss">{{ SPOT_NOTE }}</p>{% endif %}

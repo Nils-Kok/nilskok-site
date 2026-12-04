@@ -1,6 +1,6 @@
 {% macro paper(p, show_year=false) -%}
 <li class="paper" data-stage="{{ p.stage }}">
-  <a class="ptitle" href="{{ p.link }}">{{ p.title }}</a>
+  {% if p.link %}<a class="ptitle" href="{{ p.link }}">{{ p.title }}</a>{% else %}<span class="ptitle">{{ p.title }}</span>{% endif %}
   <span class="pmeta">
     {%- if p.kind == 'article' or p.kind == 'chapter' -%}
       {% if show_year %}{{ p.year }}, {% endif %}<cite>{{ p.venue }}</cite>{% if p.volume %} {{ p.volume }}{% endif %}
