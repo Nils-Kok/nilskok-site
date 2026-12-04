@@ -1,0 +1,131 @@
+# Set decision to yes or no, then commit. yes -> media.yaml, no -> media_rejected.yaml (never shown again).
+- date: '2026-01-27'
+  outlet: BNR
+  title: Woningdelen kan druk op woningmarkt flink verlichten
+  url: https://bnr.nl/nieuws/bouw-infrastructuur/10592738/woningdelen-kan-druk-op-woningmarkt-flink-verlichten
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: You posted it; same topic as your ESB woningdelen article. Page could not be checked. Your LinkedIn post "Delen delen delen" (Jan/Feb 2026) promotes the same ESB research.
+- date: '2026-01-08'
+  outlet: L1 Nieuws
+  title: L1 Nieuws, 8 januari 2026 (Sabic sale)
+  url: https://www.l1.nl/algemeen/3072008/l1-nieuws-8-januari-2026
+  lang: nl
+  type: tv
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: You posted it as regional news; possibly an interview with you. Could not be checked.
+- date: '2026-06-19'
+  outlet: NU.nl
+  title: Achter de klaslokaalhitte deze week schuilt een groter en duurder probleem
+  url: https://www.nu.nl/binnenland/6399786/achter-de-klaslokaalhitte-deze-week-schuilt-een-groter-en-duurder-probleem.html
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: You wrote "Nice reference to our research"; probably cites the schools ventilation study rather than quoting you.
+- date: '2026-07-07'
+  outlet: NOS
+  title: '973 miljard aan erfenissen: hoe komt dat en waar gaat het geld heen?'
+  url: https://nos.nl/l/2622128
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: Cites your ESB article with Dirk Brounen and Jonas Wogh (confirmed via your LinkedIn post), but does not name you.
+- date: '2026-09-12'
+  outlet: WNL
+  title: WNL item (title to fill in)
+  url: https://share.google/MK85h09NLuuez6Vk9
+  lang: nl
+  type: tv
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: 'You posted it with "Source: WNL"; content unknown.'
+- date: '2025-11-22'
+  outlet: NRC
+  title: Bouw standaardwoningen, zo kunnen we uit de woningcrisis komen
+  url: https://www.nrc.nl/nieuws/2025/11/21/bouw-standaardwoningen-zo-kunnen-we-uit-de-woningcrisis-komen-a4912828
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: You posted it without comment; could not check whether you are author or quoted.
+- date: '2025-10-28'
+  outlet: de Volkskrant
+  title: Alle partijen willen meer woningbouw. Wie heeft daarvoor de beste plannen?
+  url: https://www.volkskrant.nl/economie/alle-partijen-willen-meer-woningbouw-wie-heeft-daarvoor-de-beste-plannen~b511ffb3/
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: You posted it before the election; could not check whether you are quoted.
+- date: '2026-03-02'
+  outlet: Het Financieele Dagblad
+  title: Vesteda moet woningen verkopen omdat investeerders uitstappen
+  url: https://fd.nl/bedrijfsleven/1587986/vesteda-moet-woningen-verkopen-omdat-investeerders-uitstappen
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: Vesteda series; FD quoted you in October, possibly here too. Paywalled.
+- date: '2026-04-03'
+  outlet: Het Financieele Dagblad
+  title: Financiële zorgen Vesteda nemen toe nu steun obligatiehouders ontbreekt
+  url: https://fd.nl/financiele-markten/1591932/financiele-zorgen-vesteda-nemen-toe-nu-steun-obligatiehouders-ontbreekt
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: Vesteda series; paywalled, not checked.
+- date: '2026-09-24'
+  outlet: Het Financieele Dagblad
+  title: Vesteda wil, opnieuw, obligatievoorwaarden aanpassen om massale uitstroom te voorkomen
+  url: https://fd.nl/bedrijfsleven/1613009/vesteda-wil-opnieuw-obligatievoorwaarden-aanpassen-om-massale-uitstroom-te-voorkomen
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: MCRE WhatsApp chat
+  note: Vesteda series; paywalled, not checked.
+- date: 2026-11
+  outlet: Pointer (KRO-NCRV) and EW
+  title: Survey on heat in Dutch primary schools (first article in a series on school buildings)
+  url: null
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: LinkedIn (repost of Lisanne Wichgers)
+  note: You are quoted. Article link was only in the LinkedIn comments; paste it here to publish.
+- date: 2026-04
+  outlet: Het Financieele Dagblad
+  title: Vesteda krijgt meer tijd om dreigende leegloop te voorkomen
+  url: https://fd.nl/economie/1592060/vesteda-krijgt-meer-tijd-om-dreigende-leegloop-te-voorkomen
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: LinkedIn
+  note: You shared it with the NOS Journaal clip; not clear whether you are quoted. Paywalled.
+- date: 2025-11
+  outlet: De Limburger
+  title: Sluiting drie fabrieken is keiharde klap voor Chemelot
+  url: https://www.limburger.nl/economie/sluiting-drie-fabrieken-is-keiharde-klap-voor-chemelot-grote-kans-dat-meer-onheil-volgt/100975524.html
+  lang: nl
+  type: article
+  relevance: null
+  decision: pending
+  found_by: LinkedIn (repost of Peter Bruijns)
+  note: You reposted it; not clear whether you are quoted. Paywalled.

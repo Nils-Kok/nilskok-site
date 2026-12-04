@@ -1,0 +1,37 @@
+# type: grant | award | ranking
+- {year: 2025, type: grant, name: "RVO MOOI grant", amount: "€170,000"}
+- {year: 2024, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2023, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2023, type: grant, name: "Interreg grant", org: "EU and Limburg Province", amount: "€300,000"}
+- {year: 2022, type: award, name: "Impact Award", org: "Maastricht University"}
+- {year: 2022, type: grant, name: "NWA grant Red & Blue", org: "Dutch Research Council (NWO)", amount: "€350,000"}
+- {year: 2022, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2022, type: award, name: "2nd Prize Best Paper Award", org: "AREUEA Conference, Dublin"}
+- {year: 2021, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2020, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2018, type: grant, name: "RERI/DOE Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2018, type: grant, name: "Interreg grant", org: "EU and Limburg Province", amount: "€200,000"}
+- {year: 2017, type: award, name: "UCEM Property Award"}
+- {year: 2016, type: ranking, name: "#1 ranked Dutch economist at Maastricht University", org: "ESB Top-40"}
+- {year: 2015, type: ranking, name: "#1 ranked Dutch economist at Maastricht University", org: "ESB Top-40"}
+- {year: 2015, type: grant, name: "REVALUE", org: "Horizon 2020, European Commission", amount: "€260,000"}
+- {year: 2014, type: grant, name: "VIDI grant (personal)", org: "Dutch Research Council (NWO)", amount: "€800,000"}
+- {year: 2014, type: ranking, name: "#1 ranked economist at Maastricht University (#32 nationally)", org: "ESB Top-40"}
+- {year: 2013, type: award, name: "Best Paper Award", org: "UN Principles for Responsible Investment"}
+- {year: 2013, type: award, name: "Nick Tyrrell Research Prize"}
+- {year: 2013, type: grant, name: "CBRE Real Green Research Challenge Grant"}
+- {year: 2012, type: award, name: "Post-Doctoral Nominee", org: "Homer Hoyt Institute, West Palm Beach"}
+- {year: 2012, type: grant, name: "BEEM-UP", org: "7th Framework Programme, European Commission", amount: "€140,000"}
+- {year: 2011, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago"}
+- {year: 2011, type: award, name: "Platinum Award for Outstanding Industry Contribution", org: "Investment & Pensions Europe"}
+- {year: 2010, type: grant, name: "VENI grant (personal)", org: "Dutch Research Council (NWO)", amount: "€250,000"}
+- {year: 2010, type: award, name: "Excellent Young Scholar Award", org: "Maastricht University"}
+- {year: 2010, type: award, name: "Platinum Award for Outstanding Industry Contribution", org: "Investment & Pensions Europe"}
+- {year: 2010, type: award, name: "Best Paper Award", org: "UN Principles for Responsible Investment"}
+- {year: 2009, type: award, name: "Best Paper Award", org: "Property Research Quarterly"}
+- {year: 2009, type: award, name: "Best Paper Award", org: "Academy of Management, Organizations and the Natural Environment Division"}
+- {year: 2009, type: award, name: "Best Dissertation Award", org: "Aareal Bank & European Business School"}
+- {year: 2009, type: award, name: "European Award for Best Dissertation", org: "French Social Investment Forum"}
+- {year: 2008, type: grant, name: "RICS Research Grant (2008–2012)", org: "Royal Institution of Chartered Surveyors, London"}
+- {year: 2008, type: award, name: "Media Award", org: "Maastricht University"}
+- {year: 2008, type: grant, name: "RERI Research Grant", org: "Real Estate Research Institute, Chicago", amount: "$15,000"}

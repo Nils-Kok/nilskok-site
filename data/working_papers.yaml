@@ -1,0 +1,183 @@
+- id: ventilation-and-human-capital-formation-evidence-from-a-larg
+  title: 'Ventilation and Human Capital Formation: Evidence from a Large Field Study in Primary Schools'
+  stage: revise_resubmit
+  target_journal: 'AEJ: Applied Economics'
+  coauthors:
+  - Nicolas Duran
+  - Piet Eichholtz
+  - Juan Palacios
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: revise_resubmit
+    journal: 'AEJ: Applied Economics'
+- id: institutional-allocation-to-real-estate-global-evidence
+  title: 'Institutional Allocation to Real Estate: Global Evidence'
+  stage: revise_resubmit
+  target_journal: Real Estate Economics
+  coauthors:
+  - Alexander Carlo
+  - Piet Eichholtz
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: revise_resubmit
+    journal: Real Estate Economics
+- id: doing-well-by-feeling-good-healthy-office-buildings
+  title: 'Doing Well by Feeling Good: Healthy Office Buildings'
+  stage: revise_resubmit
+  target_journal: Real Estate Economics
+  coauthors:
+  - Minyi Hu
+  - Juan Palacios
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: revise_resubmit
+    journal: Real Estate Economics
+- id: climate-risk-and-the-insurability-of-commercial-real-estate
+  title: Climate Risk and the Insurability of Commercial Real Estate
+  stage: working_paper
+  target_journal: null
+  coauthors:
+  - Stefany Moreno Burbano
+  - Rogier Holtermans
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: submitted
+    journal: Real Estate Economics
+  - date: 2026-12
+    stage: working_paper
+    journal: null
+    note: Not under review (corrected by Nils).
+- id: does-green-finance-work-evidence-from-the-real-estate-sector
+  title: Does Green Finance Work? Evidence from the Real Estate Sector
+  stage: working_paper
+  target_journal: null
+  coauthors:
+  - Avis Devine
+  - Erkan Yönder
+  - Halil Ozgur
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: submitted
+    journal: Journal of Financial and Quantitative Analysis
+  - date: 2026-12
+    stage: working_paper
+    journal: null
+    note: Not under review (corrected by Nils).
+- id: learning-about-climate-risks-evidence-from-collateral-apprai
+  title: 'Learning about Climate Risks: Evidence from Collateral Appraisals in the U.S.'
+  stage: revise_resubmit
+  target_journal: Management Science
+  coauthors:
+  - Dongxiao Niu
+  - Juan Palacios
+  - Siqi Zheng
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: in_progress
+    journal: null
+  - date: 2026-12
+    stage: revise_resubmit
+    journal: Management Science
+- id: indoor-environment-student-satisfaction-and-learning-perform
+  title: 'Indoor Environment, Student Satisfaction, and Learning Performance: Evidence from a Large-Scale Field Experiment in University Classrooms'
+  stage: working_paper
+  target_journal: null
+  coauthors:
+  - Stefan Flagner
+  - Piet Eichholtz
+  - Steffen Künn
+  - Xudong Sun
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: in_progress
+    journal: null
+  - date: 2026-12
+    stage: working_paper
+    journal: null
+    note: Working paper (corrected by Nils).
+- id: pollution-and-cognitive-performance-a-field-experiment-in-hi
+  title: 'Pollution and Cognitive Performance: A Field Experiment in High Schools'
+  stage: in_progress
+  target_journal: null
+  coauthors:
+  - Mariet Bogaard
+  - Juan Palacios
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: in_progress
+    journal: null
+- id: subsidies-and-social-spillovers-in-solar-panel-adoption
+  title: Subsidies and Social Spillovers in Solar Panel Adoption
+  stage: working_paper
+  target_journal: null
+  coauthors:
+  - Dirk Brounen
+  - Nils van der Vegte
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: in_progress
+    journal: null
+  - date: 2026-12
+    stage: working_paper
+    journal: null
+    note: Working paper (corrected by Nils).
+- id: bidder-beware-intergenerational-wealth-transfers-and-overpay
+  title: 'Bidder Beware: Intergenerational Wealth Transfers and Overpayment in Housing Markets'
+  stage: in_progress
+  target_journal: null
+  coauthors:
+  - Jaap Bos
+  - Jonas Wogh
+  pdf: null
+  ssrn: null
+  status_history:
+  - date: 2026-01
+    stage: in_progress
+    journal: null
+- id: is-california-more-energy-efficient-than-the-rest-of-the-nat
+  title: Is California More Energy Efficient Than the Rest of the Nation? Evidence from Commercial Real Estate
+  stage: permanent_wp
+  target_journal: null
+  coauthors:
+  - Matthew E. Kahn
+  - Peng Liu
+  pdf: null
+  ssrn: null
+  year: 2016
+  series: NBER Working Paper 21912
+  status_history:
+  - date: 2026-01
+    stage: permanent_wp
+    journal: null
+- id: big-box-retailers-and-urban-carbon-emissions-the-case-of-wal
+  title: 'Big-Box Retailers and Urban Carbon Emissions: The Case of Wal-Mart'
+  stage: permanent_wp
+  target_journal: null
+  coauthors:
+  - Matthew E. Kahn
+  pdf: null
+  ssrn: null
+  year: 2013
+  series: NBER Working Paper 19912
+  status_history:
+  - date: 2026-01
+    stage: permanent_wp
+    journal: null

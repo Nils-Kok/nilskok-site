@@ -1,0 +1,170 @@
+courses:
+- years: 2015–present
+  org: Maastricht University
+  courses:
+  - Global Real Estate Leaders Program, joint with MIT (executive)
+  - Real Estate Finance (MSc)
+  - Real Estate Valuation (BSc)
+  - Alternative Investments (BSc)
+- years: 2009–2012
+  org: Luxembourg School of Finance
+  courses:
+  - Real Estate Finance and Investments (MBA)
+- years: 2006–2012
+  org: Amsterdam School of Real Estate
+  courses:
+  - Real Estate Finance and Investments (MBA)
+- years: 2008–2010
+  org: Amsterdam Institute of Finance
+  courses:
+  - Real Estate Finance and Investments (MBA)
+- years: 2008–2009
+  org: Finance Ideas Academy
+  courses:
+  - Corporate Finance (MBA)
+- years: 2004–2008
+  org: Maastricht University (Junior Lecturer)
+  courses:
+  - Real Estate Finance (MSc)
+  - Financial Management and Policy (BSc)
+  - Corporate Finance (BSc)
+  - Investment Analysis (BSc)
+guest_lectures:
+- Columbia University
+- Harvard University
+- MIT
+- University of Guelph
+- VU Amsterdam
+phd_students:
+- name: Juliette Wulms
+  start: 2026
+  line: Impact investing.
+  linkedin: https://www.linkedin.com/in/juliette-wulms/
+- name: Nils van der Vegte
+  start: 2025
+  line: Housing market policy.
+  linkedin: https://www.linkedin.com/in/nilsvandervegte/
+- name: Enver Muftic
+  start: 2025
+  line: Affordable housing.
+  linkedin: https://www.linkedin.com/in/envermuftic/
+- name: Philibert Weenink
+  start: 2023
+  line: Climate risk in real estate markets.
+  linkedin: https://www.linkedin.com/in/philibert-weenink/
+- name: Stefany Moreno Burbano
+  start: 2023
+  line: Climate finance.
+  linkedin: https://www.linkedin.com/in/stefany-moreno-burbano/
+- name: Xudong Sun
+  graduated: 2026
+  line: Commercial real estate, including the digital transformation of offices.
+  linkedin: https://www.linkedin.com/in/alex-xudong-sun-951840124/
+- name: Alexander Carlo
+  graduated: 2026
+  line: Pension funds, real assets and private markets.
+  now: Postdoctoral researcher, Toronto
+  linkedin: https://www.linkedin.com/in/alexander-carlo/
+- name: Linde Kattenberg
+  graduated: 2025
+  line: Energy efficiency and technology adoption in housing.
+  now: Postdoctoral researcher, Aarhus University
+  linkedin: https://www.linkedin.com/in/lindekattenberg/
+- name: Minyi Hu
+  graduated: 2025
+  line: How sustainability and tenant experience shape office performance.
+  now: Postdoctoral researcher, Tsinghua University
+  linkedin: https://www.linkedin.com/in/minyi-hu-7ba8b213b/
+- name: Stefan Flagner
+  graduated: 2025
+  line: Investment in sustainable real estate and healthier buildings.
+  now: Postdoctoral researcher, Maastricht Center for Real Estate
+  linkedin: https://www.linkedin.com/in/stefan-flagner/
+- name: Martijn Stroom
+  graduated: 2022
+  now: Economist; co-founder and former CEO of Spire Rating
+  linkedin: https://www.linkedin.com/in/martijnstroom/
+- name: Juan Palacios
+  graduated: 2019
+  full_name: Juan Francisco Temprano Palacios
+  now: Assistant Professor, Maastricht University; Visiting Assistant Professor, MIT Center for Real Estate
+  linkedin: https://www.linkedin.com/in/juan-palacios-1-/
+- name: Mike Langen
+  graduated: 2019
+  now: Housing economist, ABN AMRO
+  linkedin: https://www.linkedin.com/in/mike-langen-17934640/
+- name: Rogier Holtermans
+  graduated: 2016
+  now: Climate risk and sustainability research leader, Toronto
+  linkedin: https://www.linkedin.com/in/rogier-holtermans-a026021a/
+- name: Erdal Aydin
+  graduated: 2016
+  now: Assistant Professor of Economics, Sabancı University
+  linkedin: https://www.linkedin.com/in/erdal-aydin-957066104/
+- name: Andrea Chegut
+  graduated: 2013
+  deceased: true
+- name: Erkan Yönder
+  graduated: 2013
+  now: Associate Professor of Real Estate and Finance, Concordia University; founder, ReFin Quant
+  linkedin: https://www.linkedin.com/in/erkan-yonder/
+intro: I teach real estate and alternative investments at Maastricht University, from bachelor's courses to an executive
+  program for senior professionals run jointly with MIT.
+featured:
+- id: grelp
+  name: Global Real Estate Leaders Program
+  level: Executive education, with the MIT Center for Real Estate
+  role: Academic director, with Siqi Zheng (MIT), Piet Eichholtz and Juan Palacios
+  url: https://cre.mit.edu/education/global-real-estate-leaders-program/
+  paras:
+  - An executive program for mid-career professionals moving from managing real estate to leading real estate organisations.
+    Participants typically bring 15 to 30 years of experience in institutional investment, development, asset management,
+    advisory work and the public sector.
+  - 'The program runs as week-long modules on two continents: a spring module hosted by the Maastricht Center for
+    Real Estate and a fall module at MIT. Each week mixes classroom sessions with academics and industry leaders,
+    skills training and site visits.'
+  - The spring 2027 module (4 to 9 April) moves from Maastricht to Brussels and London. It covers climate risk and
+    sustainable investment, leading multicultural teams, ethics in real estate, transit-oriented development around
+    Brussels-Midi and King's Cross, building a global investment organisation, high-street retail and last-mile
+    logistics, and the use of AI in real estate investment.
+  facts:
+  - - Next module
+    - 'Spring 2027, 4–9 April: Maastricht, Brussels, London'
+  - - Format
+    - One-week modules in Europe and at MIT
+  - - Participants
+    - Senior professionals, typically 15–30 years of experience
+  photo:
+    file: grelp-maastricht-2026
+    alt: A session of the spring module in a Maastricht University classroom
+    caption: Spring module, Maastricht, April 2026
+- id: alternatives
+  name: Alternative Investments
+  level: BSc, School of Business and Economics
+  role: Course coordinator
+  paras:
+  - 'How investors analyse, structure and judge assets outside listed equity and bonds: real estate and infrastructure,
+    private equity and private debt, hedge fund strategies, structured products, commodity exposure, crypto assets,
+    and collectibles such as art and wine.'
+  - 'The course looks at each asset class through illiquidity, leverage, contract design, governance and fees, mostly
+    from the seat of a pension fund, insurer or endowment, with a look at what is on offer to individual investors.
+    Three sessions are hands-on calculation work: a property valuation, a leveraged buyout and replicating a structured
+    product''s payoff. It ends with an allocation case that pulls the asset classes together.'
+- id: valuation
+  name: Real Estate Investment and Valuation
+  level: BSc, School of Business and Economics
+  role: Course co-coordinator, with Stefan Flagner
+  paras:
+  - An introduction to real estate economics and to valuing property when information is scarce and every building
+    is different. Students work from how rents and prices form to the income approach and other valuation methods.
+  - 'Small groups build a full valuation in Excel and present it, with guest lectures from an institutional investor
+    and a valuation practice. There is no final exam: the group case and an individual paper carry the grade.'
+- id: ref
+  name: Real Estate Finance
+  level: MSc, School of Business and Economics
+  paras:
+  - Master's course on real estate investment, financing and markets.
+hero:
+  file: grelp-mit-2025
+  alt: Global Real Estate Leaders Program participants in front of the MIT Great Dome, fall module
+  credit: Global Real Estate Leaders Program, fall module at MIT
