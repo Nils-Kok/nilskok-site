@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Contact | {{ P.name }}{% endblock %}
+{% block main %}
+<section class="pagehead">
+  <h1>Contact</h1>
+  <p class="lede">For speaking and moderation requests, media enquiries and research questions. Messages go straight to Nils.</p>
+</section>
+
+<form id="contact" class="contact-form" method="POST" action="{{ P.contact.form_action or '' }}" novalidate>
+  <fieldset class="chips" id="type-chips">
+    <legend>What is this about?</legend>
+    {% for v, label in [('speaking','Speaking or moderation'),('media','Media enquiry'),('research','Research or data'),('other','Something else')] %}
+    <label class="radio"><input type="radio" name="type" value="{{ v }}" {% if loop.first %}checked{% endif %}> {{ label }}</label>
+    {% endfor %}
+  </fieldset>
+
+  <div class="row">
+    <label><span>Name</span><input name="name" autocomplete="name" required></label>
+    <label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+  </div>
+  <label><span>Organisation <span class="opt">(optional)</span></span><input name="organisation" autocomplete="organization"></label>
+
+  <div class="row" data-show="speaking">
+    <label><span>Event and city <span class="opt">(optional)</span></span><input name="event"></label>
+    <label><span>Date <span class="opt">(optional)</span></span><input name="event_date" type="date"></label>
+  </div>
+  <label data-show="media"><span>Deadline <span class="opt">(optional)</span></span><input name="deadline" placeholder="e.g. tomorrow 16:00"></label>
+
+  <label><span>Message</span><textarea name="message" rows="7" required></textarea></label>
+
+  <label class="hp" aria-hidden="true">Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+  <input type="hidden" name="_subject" value="Website contact form">
+
+  <p class="actions"><button class="btn" type="submit">Send message</button></p>
+  <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+</form>
+{% endblock %}
+{% block scripts %}
+<script>
+(() => {
+  const f = document.getElementById('contact'), status = document.getElementById('form-status');
+  const show = () => { const v = f.type.value; f.querySelectorAll('[data-show]').forEach(el => el.hidden = el.dataset.show !== v); };
+  const pre = new URLSearchParams(location.search).get('type');
+  if (pre && f.querySelector(`input[name=type][value="${pre}"]`)) f.querySelector(`input[name=type][value="${pre}"]`).checked = true;
+  f.querySelectorAll('input[name=type]').forEach(r => r.addEventListener('change', show)); show();
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const missing = [...f.querySelectorAll('[required]')].filter(i => !i.value.trim() || (i.type === 'email' && !i.checkValidity()));
+    f.querySelectorAll('[aria-invalid]').forEach(i => i.removeAttribute('aria-invalid'));
+    if (missing.length) { missing.forEach(i => i.setAttribute('aria-invalid', 'true')); missing[0].focus();
+      status.textContent = 'Add your name, a valid email address and a message, then send again.'; status.className = 'form-status err'; return; }
+    if (!f.action || f.getAttribute('action') === '') { status.textContent = 'The form is not connected yet, so this message was not sent.'; status.className = 'form-status err'; return; }
+    const btn = f.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error();
+      f.reset(); show(); status.textContent = 'Message sent. Nils will get back to you by email.'; status.className = 'form-status ok';
+      btn.textContent = 'Sent';
+    } catch {
+      status.textContent = 'The message could not be sent. Check your connection and try again.'; status.className = 'form-status err';
+      btn.disabled = false; btn.textContent = 'Send message';
+    }
+  });
+})();
+</script>
+{% endblock %}

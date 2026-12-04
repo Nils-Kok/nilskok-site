@@ -1,0 +1,69 @@
+{% extends "base.html" %}{% from "_macros.html" import img %}
+{% block title %}About | {{ P.name }}{% endblock %}
+{% block main %}
+<section class="photo-hero align-left compact" style="--focus: 50% 30%">
+  {{ img(P.about_photo.file, P.about_photo.alt, 'photo-hero-img', eager=true) }}
+  <div class="photo-hero-text">
+    <h1>About</h1>
+    <p class="lede">{{ P.title }}, {{ P.affiliation }}. {{ P.role_line }}.</p>
+  </div>
+  {% if P.about_photo.credit %}<p class="credit">{{ P.about_photo.credit }}</p>{% endif %}
+</section>
+
+<section class="pagehead bio">
+  {% for para in P.bio_long %}<p class="{{ 'lede' if loop.first else '' }}">{{ para }}</p>{% endfor %}
+</section>
+
+<section class="block" id="ventures">
+  <h2>Ventures and boards</h2>
+  <dl class="rows">{% for v in career.ventures %}
+    <dt>{% if v.url %}<a href="{{ v.url }}">{{ v.name }}</a>{% else %}{{ v.name }}{% endif %}</dt>
+    <dd><strong>{{ v.role }}</strong>{% if v.years %}, {{ v.years }}{% endif %}. {{ v.summary }}</dd>
+  {% endfor %}</dl>
+</section>
+
+<section class="block">
+  <h2>Appointments</h2>
+  <dl class="rows">{% for a in career.appointments %}<dt>{{ a.years }}</dt><dd><strong>{{ a.role }}</strong>, {{ a.org }}</dd>{% endfor %}</dl>
+  <h3>Education</h3>
+  <dl class="rows">{% for e in career.education %}<dt>{{ e.years }}</dt><dd><strong>{{ e.degree }}</strong>, {{ e.institution }}{% if e.note %}. {{ e.note }}{% endif %}</dd>{% endfor %}</dl>
+</section>
+
+<section class="block" id="teaching">
+  <h2>Teaching and supervision</h2>
+  <p>Courses, the Global Real Estate Leaders Program with MIT, and PhD students are on the <a href="teaching.html">Teaching</a> page.</p>
+</section>
+
+<section class="block">
+  <h2>Grants and honours</h2>
+  <dl class="rows">{% for y, items in honors|groupby('year')|reverse %}<dt>{{ y }}</dt><dd>{% for h in items %}{{ h.name }}{% if h.org %}, {{ h.org }}{% endif %}{% if h.amount %} ({{ h.amount }}){% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>{% endfor %}</dl>
+</section>
+
+<section class="block">
+  <h2>Professional service</h2>
+  <dl class="rows">{% for r in service.roles %}<dt>{{ r.years }}</dt><dd>{{ r.role }}</dd>{% endfor %}</dl>
+</section>
+
+<section class="block" id="media-kit">
+  <h2>For organisers and editors</h2>
+  <h3>Short bio</h3>
+  <p class="copyable" id="bio-short">{{ P.bio_short }}</p>
+  <p><button type="button" class="btn ghost" data-copy="bio-short">Copy short bio</button></p>
+  <h3>Photos</h3>
+  <p class="muted">High-resolution portraits for programmes and articles. Please include the credit where one is given.</p>
+  <ul class="presskit">
+  {% for ph in P.portraits %}
+    <li>{{ img(ph.file, 'Portrait of Nils Kok: ' ~ ph.label, sizes='(max-width: 52rem) 50vw, 14rem') }}
+      <a href="assets/img/press/{{ ph.file }}.jpg" download>Download</a> <span class="muted">{{ ph.label }}{% if ph.credit %}. {{ ph.credit }}{% endif %}</span></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
+  const t = document.getElementById(b.dataset.copy).innerText;
+  navigator.clipboard.writeText(t).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy short bio', 1600); });
+}));
+</script>
+{% endblock %}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ P.name }}{% endblock %}</title>
+<meta name="description" content="{{ P.name }}, {{ P.title }} at {{ P.affiliation }}. {{ P.tagline }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="p-{{ page }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="wordmark" href="index.html">{{ P.name }}</a>
+  <nav aria-label="Main">
+    <a href="research.html" {% if page=='research' %}aria-current="page"{% endif %}>Research</a>
+    <a href="speaking.html" {% if page=='speaking' %}aria-current="page"{% endif %}>Speaking</a>
+    <a href="media.html" {% if page=='media' %}aria-current="page"{% endif %}>Media and policy</a>
+    <a href="teaching.html" {% if page=='teaching' %}aria-current="page"{% endif %}>Teaching</a>
+    <a href="about.html" {% if page=='about' %}aria-current="page"{% endif %}>About</a>
+    <a href="contact.html" {% if page=='contact' %}aria-current="page"{% endif %}>Contact</a>
+  </nav>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <p class="slogan">{{ P.slogan }}</p>
+  <p>{{ P.honorific }} {{ P.name }}<br>{{ P.address }}</p>
+  <p class="footlinks">
+     <a href="contact.html">Contact</a>
+     {% if P.links.linkedin %}
+     <a href="{{ P.links.linkedin }}">LinkedIn</a>{% endif %}
+     {% if P.links.scholar %}
+     <a href="{{ P.links.scholar }}">Google Scholar</a>{% endif %}
+     {% if P.links.ssrn %}
+     <a href="{{ P.links.ssrn }}">SSRN</a>{% endif %}
+     {% if P.links.orcid %}
+     <a href="{{ P.links.orcid }}">ORCID</a>{% endif %}
+    
+     <a href="{{ P.links.mcre }}">Maastricht Center for Real Estate</a></p>
+  <p class="built">Updated {{ built }}</p>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,40 @@
+{% macro paper(p, show_year=false) -%}
+<li class="paper" data-stage="{{ p.stage }}">
+  <a class="ptitle" href="{{ p.link }}">{{ p.title }}</a>
+  <span class="pmeta">
+    {%- if p.kind == 'article' or p.kind == 'chapter' -%}
+      {% if show_year %}{{ p.year }}, {% endif %}<cite>{{ p.venue }}</cite>{% if p.volume %} {{ p.volume }}{% endif %}
+    {%- elif p.stage == 'permanent_wp' -%}
+      {{ p.venue }}, {{ p.year }}
+    {%- else -%}
+      <span class="tag t-{{ p.stage }}">{{ p.stage_label }}{% if p.round %}, round {{ p.round }}{% endif %}</span>{% if p.venue %} <cite>{{ p.venue }}</cite>{% endif %}
+    {%- endif %}
+    {% if p.authors %}<span class="auth">{{ p.authors }}</span>{% endif %}
+  </span>
+</li>
+{%- endmacro %}
+
+{% macro label_scale(themes, linked=true) -%}
+<ol class="scale" aria-label="Research themes by number of papers">
+{% for t in themes %}
+  <li style="--w:{{ t.pct }}%" class="lv-{{ t.label }}">
+    {% if linked %}<a href="research.html?theme={{ t.slug }}">{% endif %}
+      <span class="lv">{{ t.label }}</span>
+      <span class="ln">{{ t.name }}</span>
+      <span class="lc">{{ t.count }}</span>
+    {% if linked %}</a>{% endif %}
+  </li>
+{% endfor %}
+</ol>
+{%- endmacro %}
+
+{% macro news(m) -%}
+<li class="news">
+  <time datetime="{{ m.date }}">{{ m.date|d }}</time>
+  <span><a href="{{ m.url }}" hreflang="{{ m.lang or 'en' }}">{{ m.title }}</a> <span class="outlet">{{ m.outlet }}</span></span>
+</li>
+{%- endmacro %}
+
+{% macro img(file, alt, cls='', sizes='100vw', eager=false) -%}
+<img class="{{ cls }}" src="assets/img/{{ file }}-1000.jpg" srcset="assets/img/{{ file }}-1000.jpg 1000w, assets/img/{{ file }}-2000.jpg 2000w" sizes="{{ sizes }}" alt="{{ alt }}" {% if not eager %}loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}

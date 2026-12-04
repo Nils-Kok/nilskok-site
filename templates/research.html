@@ -1,0 +1,58 @@
+{% extends "base.html" %}{% from "_macros.html" import paper, label_scale %}
+{% block title %}Research | {{ P.name }}{% endblock %}
+{% block main %}
+{% set FP = SPOT %}
+{% if FP %}<section class="photo-hero align-left compact research-hero">
+  <div class="hero-scale-bg" aria-hidden="true">
+    {% for t in themes %}<span class="lv-{{ t.label }}" style="--w: {{ t.pct }}%"></span>{% endfor %}
+  </div>
+  <div class="photo-hero-text">
+    <h1 class="eyebrow-title">Research</h1>
+    <p class="spot-label">Paper of the week</p>
+    <blockquote class="headline">
+      <p><a href="{{ FP.link }}">{{ FP.title }}</a></p>
+      <footer>{% if FP.stage == 'published' %}<cite>{{ FP.venue }}</cite>{% if FP.volume %} {{ FP.volume }}{% endif %}, {{ FP.year }}{% else %}{{ FP.stage_label }}{% if FP.venue %}, <cite>{{ FP.venue }}</cite>{% endif %}{% endif %}. {{ FP.authors[:1]|upper }}{{ FP.authors[1:] }}.</footer>
+    </blockquote>
+    {% if SPOT_NOTE %}<p class="gloss">{{ SPOT_NOTE }}</p>{% endif %}
+  </div>
+</section>{% endif %}
+
+<form class="filters" role="search" onsubmit="return false">
+  <label class="search"><span class="vh">Search papers</span>
+    <input id="q" type="search" placeholder="Search titles, coauthors, journals" autocomplete="off"></label>
+  <fieldset class="chips" id="themes"><legend class="vh">Theme</legend>
+    <button type="button" data-theme="" aria-pressed="true">All themes</button>
+    {% for t in themes %}<button type="button" data-theme="{{ t.slug }}" data-name="{{ t.name }}" aria-pressed="false" class="lv-{{ t.label }}"><span class="dot"></span>{{ t.name }}</button>{% endfor %}
+  </fieldset>
+  <fieldset class="chips" id="stages"><legend class="vh">Status</legend>
+    <button type="button" data-stage="" aria-pressed="true">Everything</button>
+    <button type="button" data-stage="published" aria-pressed="false">Published</button>
+    <button type="button" data-stage="pipeline" aria-pressed="false">Under review</button>
+    <button type="button" data-stage="in_progress" aria-pressed="false">Working papers and in progress</button>
+  </fieldset>
+  <p id="count" class="count" aria-live="polite"></p>
+</form>
+
+<div id="results"></div>
+
+<noscript>
+<h2>Journal articles</h2><ul class="papers">{% for p in published %}{{ paper(p, show_year=true) }}{% endfor %}</ul>
+<h2>Working papers</h2><ul class="papers">{% for p in working %}{{ paper(p) }}{% endfor %}</ul>
+</noscript>
+
+<section class="block">
+  <h2>Book chapters</h2>
+  <ul class="papers">{% for c in chapters %}<li class="paper"><span class="ptitle plain">{{ c.title }}</span><span class="pmeta">{{ c.year }}, in <cite>{{ c.venue }}</cite>, eds. {{ c.editors }}. {{ c.publisher }}. <span class="auth">{{ c.authors }}</span></span></li>{% endfor %}</ul>
+</section>
+
+<section class="block">
+  <h2>Research reports</h2>
+  <ul class="papers">{% for r in reports %}<li class="paper"><span class="ptitle plain">{{ r.title }}</span><span class="pmeta">{{ r.year }}. Commissioned by {{ r.commissioned_by }}.{% if r.coauthors %} <span class="auth">with {{ r.coauthors|join(', ') }}</span>{% endif %}</span></li>{% endfor %}</ul>
+</section>
+
+<p class="muted block">Policy writing in Dutch, mostly in ESB, is now on the <a href="media.html#policy-writing">Media and policy</a> page.</p>
+{% endblock %}
+{% block scripts %}
+<script>window.PAPERS = {{ papers_json|safe }};</script>
+<script src="assets/research.js"></script>
+{% endblock %}

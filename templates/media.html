@@ -1,0 +1,35 @@
+{% extends "base.html" %}{% from "_macros.html" import news, img %}
+{% block title %}Media and policy | {{ P.name }}{% endblock %}
+{% block main %}
+{% set H = MH.headlines[MH.use] %}
+<section class="photo-hero align-left compact news-hero" style="--focus: {{ MH.photo.focus }}">
+  {{ img(MH.photo.file, MH.photo.alt, 'photo-hero-img', eager=true) }}
+  <div class="photo-hero-text">
+    <p class="eyebrow-title">Media and policy</p>
+    <blockquote class="headline" lang="{{ H.lang }}">
+      <p>“{{ H.text }}”</p>
+      <footer>{% if H.url %}<a href="{{ H.url }}">{{ H.source }}</a>{% else %}{{ H.source }}{% endif %}{% if H.date %}, {{ H.date|d if H.date|string|length == 10 else H.date }}{% endif %}</footer>
+    </blockquote>
+    {% if H.gloss %}<p class="gloss" lang="en">{{ H.gloss }}</p>{% endif %}
+  </div>
+  {% if MH.photo.credit %}<p class="credit">{{ MH.photo.credit }}</p>{% endif %}
+</section>
+<section class="pagehead">
+  <h1 class="vh">Media and policy</h1>
+</section>
+<section class="block" id="policy-writing">
+  <h2>Policy writing</h2>
+  <p class="muted">Short pieces translating the research for Dutch policymakers, mostly in <i>ESB (Economisch Statistische Berichten)</i>. In Dutch.</p>
+  <ul class="newslist long" lang="nl">{% for r in popular %}
+    <li class="news"><time>{{ r.year }}</time><span><a href="{{ r.url or 'https://esb.nu/?s=' ~ (r.title|urlencode) }}">{{ r.title }}</a> <span class="outlet">{{ 'ESB' if 'Economisch' in r.outlet else r.outlet }}{% if r.coauthors %}, with {{ r.coauthors|join(', ') }}{% endif %}</span></span></li>{% endfor %}
+  </ul>
+</section>
+<section class="block">
+  <h2>Coverage and interviews</h2>
+{% if media %}
+<ul class="newslist long">{% for m in media %}{{ news(m) }}{% endfor %}</ul>
+{% else %}
+<p class="muted">No coverage has been approved yet. New items are checked nightly and appear here after review.</p>
+{% endif %}
+</section>
+{% endblock %}
