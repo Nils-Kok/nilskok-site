@@ -1,0 +1,81 @@
+name: Nils Kok
+honorific: Prof. dr.
+title: Professor of Real Estate Finance
+affiliation: Maastricht University
+role_line: Director, Maastricht Center for Real Estate
+email: n.kok@maastrichtuniversity.nl   # not shown on the site; the contact form is used instead
+address: School of Business and Economics, Tongersestraat 53, 6211 LM Maastricht, The Netherlands
+# Phone numbers deliberately left off the public site.
+links:
+  linkedin: https://www.linkedin.com/in/nilskok/
+  scholar: null      # add Google Scholar profile URL
+  ssrn: null         # add SSRN author page
+  orcid: null        # add ORCID iD
+  mcre: https://www.maastrichtrealestate.com
+
+slogan: To innovate and inspire.
+focus: Real assets
+headline: The economics of real assets.
+tagline: Energy, health and climate risk in buildings, and the capital that owns them.
+
+bio_short: >-
+  Nils Kok is Professor of Real Estate Finance at Maastricht University and Director of the
+  Maastricht Center for Real Estate. His research on energy efficiency, sustainability and climate
+  risk in real estate has appeared in the American Economic Review, the Review of Economics and
+  Statistics and the RAND Journal of Economics. He founded GRESB, the global ESG benchmark for real
+  assets, which was acquired by GBCI in 2014 and is now owned by General Atlantic.
+
+bio_long:
+  - >-
+    Nils Kok is Professor of Real Estate Finance at Maastricht University, where he also serves as
+    Director of the Maastricht Center for Real Estate. His research spans urban economics and
+    institutional real estate investment, with a particular focus on the economics of energy
+    efficiency, sustainability, and climate risk in the built environment.
+  - >-
+    His work has been published in leading academic journals, including the American Economic
+    Review, The Review of Economics and Statistics, The RAND Journal of Economics, The Journal of
+    Public Economics, and Real Estate Economics. His research is regularly featured in international
+    media outlets and industry publications, including The Guardian, Australian Financial Review,
+    Handelsblatt, Het Financieele Dagblad, Bloomberg, and Europe Real Estate.
+  - >-
+    In addition to his academic work, Nils serves on the investment advisory committee of bpfBOUW,
+    the largest pension fund for the Dutch construction industry. Previously, he was a
+    non-executive board member and Chief Economist at GeoPhy, a provider of real estate analytics
+    and automated valuations, acquired by Walker & Dunlop in 2022. He founded and led GRESB, the
+    global ESG benchmark and analytics provider for real estate and infrastructure investments,
+    acquired by GBCI in 2014, sold to Summit Partners in 2020 and to General Atlantic in 2024.
+  - >-
+    Nils received his PhD from Maastricht University and lives in Maastricht with his wife and
+    three children.
+
+research_themes:
+  - name: Energy efficiency & policy
+    blurb: What green labels, standards and subsidies do to prices, energy use and investment.
+    keywords: [energy, green, label, solar, insulation, electricity, minimum energy, environmental, sustainab, carbon, rebound]
+  - name: Health & indoor environment
+    blurb: Ventilation, air quality and temperature, and their effects on learning, productivity and health.
+    keywords: [indoor, ventilation, health, cognit, temperature, healthy, air quality, pollution, carbon dioxide, home, crowded, tenant satisfaction]
+  - name: Climate risk
+    blurb: How flood and climate exposure gets priced in housing, mortgages and insurance.
+    keywords: [climate, flood]
+  - name: Institutional real estate investment
+    blurb: Pension funds, REITs, governance and the cost of investing in real assets.
+    keywords: [pension, reit, institutional, governance, investment, portfolio, infrastructure, shareholder, executive, corporate control, senior housing, big data, transparency, gender]
+  - name: Housing & urban economics
+    blurb: Land use, housing markets and the local effects of urban amenities.
+    keywords: [housing, land use, house prices, coffeeshop, bidder, wealth]
+
+about_photo: {file: portrait-outdoor-2020, alt: "Portrait of Nils Kok outdoors in front of a building with a dark slatted facade", credit: "Photo: Nina Crebas"}
+portraits:   # offered for download in the media kit; add credits
+  - {file: portrait-studio-2023, label: "Studio portrait, 2023 (portrait format)", credit: "Photo: Maastricht University"}
+  - {file: portrait-outdoor-2020, label: "Outdoor portrait, 2020 (landscape)", credit: "Photo: Nina Crebas"}
+  - {file: portrait-brick-2016, label: "Black and white, 2016 (landscape)", credit: "Photo: Nina Crebas"}
+
+contact:
+  # Where the form sends messages. Create a free form at formspree.io (or web3forms.com) with your email
+  # and paste its endpoint here, e.g. https://formspree.io/f/abcdwxyz. Until then the form shows a notice.
+  form_action: null
+cv:
+  show_email: false   # public CV PDF leaves out email and phone numbers (Nils, 3 Dec 2026)
+  show_phone: false
+  contact_line: "Contact via nilskok website contact form"   # CHECK wording once the domain is live

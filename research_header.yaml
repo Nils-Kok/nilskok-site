@@ -1,0 +1,23 @@
+# Weekly spotlight at the top of the Research page.
+# The queue advances every Monday, starting from start_week; it loops when it reaches the end.
+# To show a specific paper now, put its id in `pin`. Notes are optional one-liners in your words.
+pin: null
+start_week: 2026-11-30
+queue:
+  - id: subsidies-and-social-spillovers-in-solar-panel-adoption
+    note: "One subsidised household spreads solar adoption through its family network: a programme for 4,200 homes led to as many as 80,000 extra installations."
+  - id: the-impact-of-financial-incentives-on-technology-adoption-ev
+  - id: the-impact-of-minimum-energy-performance-standards-on-the-co
+    note: "What the Dutch label-C obligation did to office energy performance and prices."
+  - id: climate-risk-and-the-insurability-of-commercial-real-estate
+    note: "Hurricane exposure raises insurance costs for US commercial property, and those costs show up in value."
+  - id: how-high-is-the-bar-pension-fund-benchmark-choices-in-real-a
+  - id: the-efficacy-of-energy-efficiency-measuring-the-returns-to-h
+    note: "Home insulation cuts gas use by about a fifth and pays back in roughly five years."
+  - id: indoor-environment-student-satisfaction-and-learning-perform
+  - id: does-green-finance-work-evidence-from-the-real-estate-sector
+  - id: dutch-dilemma-housing-prices-and-flood-risk-exposure
+  - id: learning-about-climate-risks-evidence-from-collateral-apprai
+  - id: tenant-satisfaction-and-commercial-building-performance
+# Previous feature (2010 AER paper), kept for reference:
+#   doing-well-by-doing-good-green-office-buildings

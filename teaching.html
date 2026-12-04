@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% from "_macros.html" import img %}
+{% block title %}Teaching | {{ P.name }}{% endblock %}
+{% block main %}
+<section class="photo-hero align-left compact" style="--focus: 50% 72%">
+  {{ img(teaching.hero.file, teaching.hero.alt, 'photo-hero-img', eager=true) }}
+  <div class="photo-hero-text">
+    <h1>Teaching</h1>
+    <p class="lede">{{ teaching.intro }}</p>
+  </div>
+  {% if teaching.hero.credit %}<p class="credit">{{ teaching.hero.credit }}</p>{% endif %}
+</section>
+
+{% for c in teaching.featured %}
+<section class="block course" id="{{ c.id }}">
+  <h2>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</h2>
+  <p class="course-meta">{{ c.level }}{% if c.role %}. {{ c.role }}{% endif %}</p>
+  <div class="course-body">
+    <div class="course-text">{% for p in c.paras %}<p>{{ p }}</p>{% endfor %}</div>
+    {% if c.facts or c.photo %}<div class="course-side">{% if c.photo %}<figure class="course-photo">{{ img(c.photo.file, c.photo.alt, 'course-photo-img') }}<figcaption>{{ c.photo.caption }}</figcaption></figure>{% endif %}{% endif %}
+    {% if c.facts %}<dl class="course-facts">{% for k,v in c.facts %}<dt>{{ k }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>{% endif %}
+    {% if c.facts or c.photo %}</div>{% endif %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="block" id="phd">
+  <h2>PhD students</h2>
+  <p class="muted">As co-promotor at Maastricht University.</p>
+  <h3>Current</h3>
+  <ul class="people">{% for s in teaching.phd_students if not s.graduated %}
+    <li><span class="who">{% if s.linkedin %}<a href="{{ s.linkedin }}" title="{{ s.name }} on LinkedIn">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</span><span class="when">since {{ s.start }}</span>{% if s.line %}<span class="what">{{ s.line }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+  <h3>Graduated</h3>
+  <ul class="people">{% for s in teaching.phd_students if s.graduated %}
+    <li><span class="who">{% if s.linkedin %}<a href="{{ s.linkedin }}" title="{{ s.name }} on LinkedIn">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</span><span class="when">{{ s.graduated }}</span>{% if s.now %}<span class="what">{{ s.now }}</span>{% endif %}{% if s.line %}<span class="what thesis">{{ s.line }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="block" id="earlier">
+  <h2>All courses</h2>
+  <dl class="rows">{% for c in teaching.courses %}<dt>{{ c.years }}</dt><dd><strong>{{ c.org }}</strong>: {{ c.courses|join('; ') }}</dd>{% endfor %}</dl>
+</section>
+{% endblock %}

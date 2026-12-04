@@ -1,0 +1,16 @@
+# Headline shown over the photo at the top of "In the news". Pick one by setting `use`.
+use: 0
+photo: {file: portrait-brick-2016, alt: "Black and white portrait of Nils Kok against a dark brick wall", focus: "50% 30%", credit: "Photo: Nina Crebas"}
+headlines:
+  - text: "Natuurlijk gaat beleggingswaarde Nederlandse woningen naar beneden"
+    lang: nl
+    gloss: "Of course the investment value of Dutch homes is going down"
+    source: Vastgoedmarkt
+    date: 2026-09-14
+    url: https://www.vastgoedmarkt.nl/210984/nils-kok-natuurlijk-gaat-beleggingswaarde-nederlandse-woningen-naar-beneden
+  - text: "Ik heb er geen enkele twijfel over dat deze resultaten voor heel Nederland gelden"
+    lang: nl
+    gloss: "I have no doubt that these results apply to the whole of the Netherlands"
+    source: Pointer (KRO-NCRV) and EW, on heat in primary schools
+    date: 2026-11
+    url: null

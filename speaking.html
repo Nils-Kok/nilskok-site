@@ -1,0 +1,56 @@
+{% extends "base.html" %}{% from "_macros.html" import img %}
+{% block title %}Speaking | {{ P.name }}{% endblock %}
+{% block main %}
+<section class="photo-hero align-{{ speaking.hero_photo.align or 'left' }}" style="--focus: {{ speaking.hero_photo.focus or '50% 40%' }}">
+  {{ img(speaking.hero_photo.file, speaking.hero_photo.alt, 'photo-hero-img', eager=true) }}
+  <div class="photo-hero-text">
+    <h1 class="eyebrow-title">Speaking and moderation</h1>
+    {% set Q = speaking.quotes[speaking.use_quote] if speaking.quotes else none %}
+    {% if Q %}
+    <blockquote class="headline">
+      <p>“{{ Q.text }}”</p>
+      <footer>{{ Q.source }}{% if Q.context %}, {{ Q.context }}{% endif %}</footer>
+    </blockquote>
+    {% endif %}
+    <p class="actions"><a class="btn light" href="contact.html?type=speaking">Send a speaking request</a> <a class="btn ghost light" href="about.html#media-kit">Bio and photos for organisers</a></p>
+  </div>
+  <p class="credit">{{ speaking.hero_photo.credit }}</p>
+</section>
+
+{% if upcoming %}
+<section class="block"><h2>Upcoming</h2>
+<ul class="events">{% for e in upcoming %}<li><time datetime="{{ e.date }}">{{ e.date|d }}</time> <span>{{ e.type|capitalize }}, {% if e.url %}<a href="{{ e.url }}">{{ e.event }}</a>{% else %}{{ e.event }}{% endif %}{% if e.city %}, {{ e.city }}{% endif %}</span></li>{% endfor %}</ul></section>
+{% endif %}
+
+{% if past %}
+<section class="block"><h2>Recent speaking engagements</h2>
+<ul class="events">{% for e in past %}<li><time datetime="{{ e.date }}">{{ e.date|d }}</time> <span>{{ e.type|capitalize }}, {% if e.url %}<a href="{{ e.url }}">{{ e.event }}</a>{% else %}{{ e.event }}{% endif %}{% if e.city %}, {{ e.city }}{% endif %}</span></li>{% endfor %}</ul></section>
+{% endif %}
+
+{% for v in speaking.videos %}
+<section class="block watch">
+  <h2>Watch</h2>
+  <figure class="video">
+    <video controls preload="none" playsinline poster="assets/video/{{ v.poster }}" lang="{{ v.lang }}">
+      <source src="assets/video/{{ v.file }}" type="video/mp4">
+    </video>
+    <figcaption><strong>{{ v.title }}.</strong> {{ v.caption }} <span class="credit-inline">{{ v.credit }}</span></figcaption>
+  </figure>
+</section>
+{% endfor %}
+
+{% for g in speaking.gallery %}
+<section class="gallery-group">
+  <h2>{{ g.event }}</h2>
+  <div class="gallery-grid">
+  {% for ph in g.photos %}<figure class="{{ ph.orient }}">{{ img(ph.file, ph.alt, sizes='(max-width: 52rem) 100vw, 33vw') }}</figure>{% endfor %}
+  </div>
+  <p class="credit-inline muted">{{ g.credit }}</p>
+</section>
+{% endfor %}
+
+<section class="block split">
+  <div><h2>Industry stages</h2><p class="venues">{{ speaking.industry_venues|join('; ') }}</p></div>
+  <div><h2>Academic seminars</h2><p class="venues">{{ speaking.academic_venues|join('; ') }}</p></div>
+</section>
+{% endblock %}

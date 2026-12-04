@@ -1,0 +1,91 @@
+# Approved coverage. Edit freely.
+- date: '2026-11-28'
+  outlet: NOS
+  title: 'Huren bij een hospita: vergane glorie of terug van weggeweest?'
+  url: https://nos.nl/l/2641370
+  lang: nl
+  type: article
+  verified: quoted; found by web search
+- date: '2026-10-28'
+  outlet: NPO Radio 1, De Rode Draad
+  title: 'Leerprestaties lijden onder de hitte: ''Start een Nationaal Koeltefonds'''
+  url: https://www.nporadio1.nl/fragmenten/de-rode-draad/01a18736-08d5-72f4-bdad-f699ac261468/2026-10-28-leerprestaties-lijden-onder-de-hitte-start-een-nationaal-koeltefonds
+  lang: nl
+  type: radio
+  verified: guest; MCRE chat + programme page
+- date: '2026-10-19'
+  outlet: Het Financieele Dagblad (via PropertyNL)
+  title: Deel obligatiehouders weigert Vesteda opnieuw extra speelruimte te geven
+  url: https://propertynl.com/Nieuws/Deel-obligatiehouders-weigert-Vesteda-opnieuw-extra-speelruimte-te-geven/bf973ada-a7ee-4431-9903-18ec774b2e73
+  lang: nl
+  type: article
+  verified: quoted; found by web search
+- date: '2026-10-01'
+  outlet: Vastgoedmarkt
+  title: Wat zeggen Oopen en Well House over de kantorenmarkt? 'Er is geen beleggingsmarkt'
+  url: https://www.vastgoedmarkt.nl/211251/wat-zeggen-oopen-en-well-house-over-de-kantorenmarkt-er-is-geen-beleggingsmarkt
+  lang: nl
+  type: article
+  verified: quoted; LinkedIn repost
+- date: '2026-09-18'
+  outlet: NOS
+  title: Genoeg huurwoningen komen er voorlopig ook van grote investeerders niet
+  url: https://nos.nl/artikel/2631538-genoeg-huurwoningen-komen-er-voorlopig-ook-van-grote-investeerders-niet
+  lang: nl
+  type: article
+  verified: quoted; found by web search
+- date: '2026-09-14'
+  outlet: Vastgoedmarkt
+  title: 'Nils Kok: ''Natuurlijk gaat beleggingswaarde Nederlandse woningen naar beneden'''
+  url: https://www.vastgoedmarkt.nl/210984/nils-kok-natuurlijk-gaat-beleggingswaarde-nederlandse-woningen-naar-beneden
+  lang: nl
+  type: interview
+  verified: interview; LinkedIn repost
+- date: '2026-04-14'
+  outlet: BNR Nieuwsradio
+  title: Interview on the Evergrande fraud plea and its global repercussions
+  url: https://www.bnr.nl/gemist?date=14-04-2026&time=13-05-56
+  lang: nl
+  type: radio
+  verified: 'your LinkedIn post: "(Dutch) interview on BNR Nieuwsradio"'
+- date: '2026-04-03'
+  outlet: NOS Journaal
+  title: Interview on Vesteda and institutional investors in Dutch rental housing
+  url: https://npo.nl/start/afspelen/nos-journaal_103985
+  lang: nl
+  type: tv
+  verified: MCRE chat + UM Finance department news
+- date: '2026-04-03'
+  outlet: NOS
+  title: Vesteda moet mogelijk duizenden huurwoningen verkopen, hoe kan dat?
+  url: https://nos.nl/artikel/2608876-vesteda-moet-mogelijk-duizenden-huurwoningen-verkopen-hoe-kan-dat
+  lang: nl
+  type: article
+  verified: quoted; MCRE chat
+- date: '2026-02-26'
+  outlet: BNR Nieuwsradio
+  title: Morning interview on the shrinking Dutch rental market
+  url: https://www.bnr.nl/gemist?date=26-02-2026&time=06-45-53
+  lang: nl
+  type: radio
+  verified: 'your LinkedIn post: "Interview on BNR Nieuwsradio this morning"'
+- date: '2026-02-26'
+  outlet: Het Financieele Dagblad
+  title: Private huurmarkt krimpt verder door verkoopgolf vastgoedbeleggers
+  url: https://fd.nl/economie/1587295/private-huurmarkt-krimpt-verder-door-verkoopgolf-vastgoedbeleggers
+  lang: nl
+  type: article
+  verified: 'your LinkedIn post: "Coverage in Het Financieele Dagblad". CHECK date.'
+- date: '2026-02-24'
+  outlet: BNR Nieuwsradio
+  title: Radio interview on BNR Nieuwsradio
+  url: https://www.bnr.nl/gemist?date=2026-02-24&time=17:41:19
+  lang: nl
+  type: radio
+- date: '2022-11-28'
+  outlet: Nieuwsuur
+  title: Studio guest on affordable rents and capping prices in the free rental sector
+  url: https://npo.nl/start/afspelen/nieuwsuur_3497
+  lang: nl
+  type: tv
+  verified: 'NPO episode page names Nils as studio guest. CHECK date: inferred from the episode topics, not stated on the page.'

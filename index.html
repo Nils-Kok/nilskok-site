@@ -1,0 +1,52 @@
+{% extends "base.html" %}{% from "_macros.html" import paper, label_scale, news, img %}
+{% block main %}
+<section class="hero">
+  <div class="hero-text">
+    <p class="home-headline">{{ P.headline }}</p>
+    <h1 class="vh">{{ P.name }}, {{ P.title }}, {{ P.affiliation }}</h1>
+    <p class="actions"><a class="btn" href="research.html">Browse all papers</a></p>
+  </div>
+  <figure class="hero-scale">
+    {{ label_scale(themes) }}
+  </figure>
+</section>
+
+<section class="block">
+  <h2>Recent working papers</h2>
+  <ul class="papers">
+  {% for p in (working|selectattr('stage','in',['revise_resubmit','submitted','working_paper'])|list)[:3] %}{{ paper(p) }}{% endfor %}
+  </ul>
+  <p><a href="research.html?stage=in_progress">Work in progress and earlier working papers</a></p>
+</section>
+
+<section class="block">
+  <h2>Recent publications</h2>
+  <ul class="papers">
+  {% for p in published[:3] %}{{ paper(p, show_year=true) }}{% endfor %}
+  </ul>
+  <p><a href="research.html">All journal articles</a></p>
+</section>
+
+<div class="home-columns">
+  <section class="home-col">
+    <a class="photo-tile" href="speaking.html" style="--focus: 50% 25%">
+      {{ img('stage-inrev-2026-close', 'Nils Kok on stage at the INREV Academy Day 2026', sizes='(max-width: 52rem) 100vw, 50vw') }}
+      <span class="pt-text"><span class="pt-title">Speaking and moderation</span><span class="pt-sub">Keynotes, panels and conference chairing, from IPE to INREV.</span></span>
+    </a>
+    <h2>Recent</h2>
+    <ul class="events">{% for e in recent_events %}<li><time datetime="{{ e.date }}">{{ e.date|d }}</time> <span>{% if e.upcoming %}<span class="tag t-submitted">Upcoming</span> {% endif %}{{ e.type|capitalize }}, {% if e.url %}<a href="{{ e.url }}">{{ e.event }}</a>{% else %}{{ e.event }}{% endif %}{% if e.city %}, {{ e.city }}{% endif %}</span></li>{% endfor %}</ul>
+    <p><a href="speaking.html">All speaking engagements</a></p>
+  </section>
+  <section class="home-col">
+    <a class="photo-tile" href="media.html" style="--focus: 50% 30%">
+      {{ img('portrait-brick-2016', 'Black and white portrait of Nils Kok against a dark brick wall', sizes='(max-width: 52rem) 100vw, 50vw') }}
+      <span class="pt-text"><span class="pt-title">Media and policy</span><span class="pt-sub">Policy writing in ESB and coverage in NOS, FD, BNR and more.</span></span>
+    </a>
+    <h2>Recent</h2>
+    <ul class="newslist">{% for m in recent_mp %}
+      <li class="news"><time datetime="{{ m.date }}">{{ m.date|d if m.date|string|length == 10 else m.date }}</time><span><a href="{{ m.url }}" hreflang="{{ m.lang or 'en' }}">{{ m.title }}</a> <span class="outlet">{{ m.outlet }}{% if m.kind == 'policy' %}, policy writing{% endif %}</span></span></li>{% endfor %}
+    </ul>
+    <p><a href="media.html">All media and policy</a></p>
+  </section>
+</div>
+{% endblock %}

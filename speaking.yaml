@@ -1,0 +1,161 @@
+engagements:
+- date: '2026-12-10'
+  type: keynote
+  event: Paris Proof Congres 2026 (DGBC)
+  city: The Hague
+  url: https://www.dgbc.nl/agenda/paris-proof-congres-2026/
+  note: Main-stage speaker. CHECK role and title.
+- date: '2026-11-12'
+  type: keynote
+  event: 'INREV Academy Day: Trends shaping European real estate'
+  city: null
+  url: null
+  note: Talk plus GRELP and INREV Academy Awards. CHECK city.
+- date: '2026-11-04'
+  type: organiser
+  event: Maastricht Housing Workshop (MCRE), keynote by Albert Saiz
+  city: Maastricht
+  url: null
+  note: 4–5 November, co-organised with Max Löffler, Juan Palacios and Dirk Brounen.
+- date: '2026-10-01'
+  type: speaker
+  event: 'Healthy Buildings: Impact on People and Performance (Healthy Building Movement)'
+  city: Eindhoven
+  url: https://healthybuildingmovement.com
+  note: Presented evidence on air quality and learning in schools.
+- date: '2026-09-17'
+  type: conference chair
+  event: IPE Real Assets Infrastructure & Natural Capital Global Conference & Awards
+  city: Munich
+  url: https://ipe.swoogo.com/real-assets-awards2026
+  note: Conference chair, 17–18 September; also chaired the awards.
+- date: '2026-04-21'
+  type: organiser
+  event: 'MCRE workshop: Real Estate Resilience'
+  city: Maastricht
+  url: null
+  note: Moderated sessions on transition risk, climate risk and healthy buildings; same day as Xudong Sun’s PhD defence. CHECK date.
+academic_venues:
+- ASSA / AREUEA (annually)
+- NBER Summer Institute (Boston)
+- Harvard Business School
+- Yale University
+- University of Cambridge
+- UC Berkeley (Haas and Goldman School)
+- UC Energy Institute
+- University of Michigan
+- University of Southern California
+- UC Irvine
+- University of Illinois Urbana-Champaign
+- University of Cincinnati
+- University of Connecticut
+- National University of Singapore
+- École Polytechnique (Paris)
+- HEC Geneva
+- University of St. Gallen
+- City University Cass Business School (London)
+- TU Eindhoven
+- Maastricht University
+- Real Estate Research Institute (Chicago)
+- Homer Hoyt Institute (West Palm Beach)
+- BECC Conference (Sacramento)
+- Economics for Energy (Madrid)
+- UN PRI/SIRP Conference (Stockholm)
+- International AREUEA Meeting (Jeju)
+- Financial Management Association (New York)
+- Academy of Management (Chicago)
+- Asian Real Estate Society (Shanghai)
+- INQUIRE Europe (Oslo)
+- EFM Corporate Governance Meeting (Leeds)
+industry_venues:
+- MIPIM (Cannes)
+- Financial Times Conference (London)
+- PERE Forum (London)
+- AFIRE (New York
+- Hamburg)
+- Pension Real Estate Association (Washington DC)
+- NAREIT Leader in the Light (Dallas)
+- REIT World (San Diego)
+- ULI (Chicago)
+- Greenbuild (San Francisco)
+- Ceres Annual Conference (San Francisco)
+- UN Principles for Responsible Investment (Paris)
+- Annual Forum on Responsible Investing (New York)
+- REALpac (Toronto)
+- Green Cities (Sydney)
+- Carbon War Room Asia (Singapore)
+- Carrier Distinguished Sustainability Speaker Series (Singapore/Bangkok)
+- Provada (Amsterdam)
+- Ecobuild (London)
+- BOMA Bay Area (San Francisco)
+- Nuon (Amsterdam)
+topics:
+- Climate risk and the repricing of real estate
+- 'Minimum energy performance standards: what the Dutch evidence shows'
+- Healthy buildings, productivity and learning
+- 'ESG in real assets: from benchmark to valuation'
+- Institutional allocation to real estate and infrastructure
+booking: Use the contact form for speaking and moderation requests.
+undated_to_confirm:
+- event: 'EU MEPS implementers meeting: lessons from the Dutch label-C obligation'
+  city: Vienna
+  type: speaker
+  note: Autumn 2026; add date.
+- event: 'START the Conversation: innovation in Europe vs the US (START Maastricht)'
+  city: Maastricht
+  type: panel
+  note: Autumn 2026, ~150 attendees; add date.
+- type: host
+  event: 'Investor event: institutional investment in real assets (with Piet Eichholtz and Dirk Brounen)'
+  city: Maastricht
+  url: null
+  note: Around April 2026 per LinkedIn; add exact date.
+hero_photo:
+  file: ipe-2026-panel
+  alt: Nils Kok moderating a panel at the IPE Real Assets conference in Munich, 2026
+  credit: 'Photo: IPE Real Assets'
+  align: right
+  focus: 35% 40%
+  check: Confirm photographer credit and permission with IPE.
+gallery:
+- event: Conference chair, IPE Real Assets Infrastructure & Natural Capital Global Conference & Awards, Munich, September 2026
+  credit: 'Photos: IPE Real Assets'
+  photos:
+  - file: ipe-2026-podium-logo
+    alt: Nils Kok at the IPE Real Assets podium
+    orient: port
+  - file: ipe-2026-awards-gala
+    alt: Nils Kok in black tie hosting the IPE Real Assets Global Awards 2026
+    orient: port
+  - file: ipe-2026-onstage-duo
+    alt: Nils Kok in conversation with a speaker on the IPE Real Assets stage
+    orient: land
+  - file: ipe-2026-podium-silhouettes
+    alt: Nils Kok at the podium, seen past the silhouettes of the audience
+    orient: port
+  - file: ipe-2026-podium-slide
+    alt: Nils Kok at the podium in front of his title slide
+    orient: port
+- event: Keynote, INREV Academy Day, November 2026
+  credit: 'Photos: INREV'
+  photos:
+  - file: stage-inrev-2026-slide
+    alt: Nils Kok presenting a slide on the European construction market at the INREV Academy Day
+    orient: land
+  - file: stage-inrev-2026-wide
+    alt: Nils Kok speaking on stage at the INREV Academy Day, audience in the foreground
+    orient: land
+videos:
+- file: nvm-innovatie-2023.mp4
+  poster: nvm-innovatie-2023-poster.jpg
+  title: NVM Business Innovatie 2023
+  caption: On what the label-C requirement did to the Dutch office market. In Dutch, with subtitles; 1 minute.
+  credit: 'Video: NVM Business'
+  lang: nl
+  check: Confirm NVM is fine with hosting the clip.
+quotes:
+- text: Our amazing conference chair … helped us navigate the packed programme.
+  source: IPE Real Assets
+  context: Infrastructure & Natural Capital Global Conference, Munich, September 2026
+  check: From IPE Real Assets' public LinkedIn post; ask IPE whether they are happy to be quoted, or for a fuller line.
+use_quote: 0
