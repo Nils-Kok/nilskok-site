@@ -56,7 +56,7 @@ for w in D["working_papers"]:
     venue = w.get("series") or w.get("target_journal")
     papers.append(dict(id=w["id"], title=w["title"], year=w.get("year"), venue=venue, volume=None,
                        stage=w["stage"], round=w.get("round"), authors=authors_line(w["coauthors"]),
-                       doi=None, pdf=w.get("pdf"), ssrn=w.get("ssrn"),
+                       doi=None, pdf=w.get("pdf"), ssrn=w.get("ssrn"), url=w.get("url"),
                        themes=themes_for(w["title"], w.get("themes")), kind="working"))
 for c in D["book_chapters"]:
     papers.append(dict(id=c["id"], title=c["title"], year=int(c["year"]), venue=c["book"], volume=None,
@@ -64,7 +64,7 @@ for c in D["book_chapters"]:
                        kind="chapter", publisher=c.get("publisher"), editors=c.get("editors")))
 for p in papers:
     p["link"] = (f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("pdf") or p.get("ssrn") or p.get("url") or None)
-    p["link_label"] = "DOI" if p.get("doi") else ("PDF" if p.get("pdf") else ("SSRN" if p.get("ssrn") else "Find on Scholar"))
+    p["link_label"] = "DOI" if p.get("doi") else ("PDF" if p.get("pdf") else ("SSRN" if p.get("ssrn") else ("Link" if p.get("url") else None)))
     p["stage_label"] = STAGES[p["stage"]]
 
 themes = []
