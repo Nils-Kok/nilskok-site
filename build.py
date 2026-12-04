@@ -63,7 +63,7 @@ for c in D["book_chapters"]:
                        stage="published", authors=authors_line(c["coauthors"]), themes=themes_for(c["title"]),
                        kind="chapter", publisher=c.get("publisher"), editors=c.get("editors")))
 for p in papers:
-    p["link"] = (f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("pdf") or p.get("ssrn") or scholar(p["title"]))
+    p["link"] = (f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("pdf") or p.get("ssrn") or p.get("url") or None)
     p["link_label"] = "DOI" if p.get("doi") else ("PDF" if p.get("pdf") else ("SSRN" if p.get("ssrn") else "Find on Scholar"))
     p["stage_label"] = STAGES[p["stage"]]
 
