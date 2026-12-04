@@ -91,7 +91,8 @@
     stage: revise_resubmit
     journal: Management Science
 - id: indoor-environment-student-satisfaction-and-learning-perform
-  title: 'Indoor Environment, Student Satisfaction, and Learning Performance: Evidence from a Large-Scale Field Experiment in University Classrooms'
+  title: 'Indoor Environment, Student Satisfaction, and Learning Performance: Evidence from a Large-Scale Field
+    Experiment in University Classrooms'
   stage: working_paper
   target_journal: null
   coauthors:
@@ -167,6 +168,7 @@
   - date: 2026-01
     stage: permanent_wp
     journal: null
+  url: https://www.nber.org/papers/w21912
 - id: big-box-retailers-and-urban-carbon-emissions-the-case-of-wal
   title: 'Big-Box Retailers and Urban Carbon Emissions: The Case of Wal-Mart'
   stage: permanent_wp
@@ -181,3 +183,4 @@
   - date: 2026-01
     stage: permanent_wp
     journal: null
+  url: https://www.nber.org/papers/w19912
