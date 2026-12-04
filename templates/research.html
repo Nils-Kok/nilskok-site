@@ -50,7 +50,6 @@
   <ul class="papers">{% for r in reports %}<li class="paper"><span class="ptitle plain">{{ r.title }}</span><span class="pmeta">{{ r.year }}. Commissioned by {{ r.commissioned_by }}.{% if r.coauthors %} <span class="auth">with {{ r.coauthors|join(', ') }}</span>{% endif %}</span></li>{% endfor %}</ul>
 </section>
 
-<p class="muted block">Policy writing in Dutch, mostly in ESB, is now on the <a href="media.html#policy-writing">Media and policy</a> page.</p>
 {% endblock %}
 {% block scripts %}
 <script>window.PAPERS = {{ papers_json|safe }};</script>
