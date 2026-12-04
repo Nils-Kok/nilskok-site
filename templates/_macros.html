@@ -31,7 +31,7 @@
 {% macro news(m) -%}
 <li class="news">
   <time datetime="{{ m.date }}">{{ m.date|d }}</time>
-  <span><a href="{{ m.url }}" hreflang="{{ m.lang or 'en' }}">{{ m.title }}</a> <span class="outlet">{{ m.outlet }}</span></span>
+  <span>{% if m.url %}<a href="{{ m.url }}" hreflang="{{ m.lang or 'en' }}">{{ m.title }}</a>{% else %}{{ m.title }}{% endif %} <span class="outlet">{{ m.outlet }}</span></span>
 </li>
 {%- endmacro %}
 
