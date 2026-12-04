@@ -74,7 +74,7 @@ portraits:   # offered for download in the media kit; add credits
 contact:
   # Where the form sends messages. Create a free form at formspree.io (or web3forms.com) with your email
   # and paste its endpoint here, e.g. https://formspree.io/f/abcdwxyz. Until then the form shows a notice.
-  form_action: null
+  form_action: https://formspree.io/f/mljnravn
 cv:
   show_email: false   # public CV PDF leaves out email and phone numbers (Nils, 3 Dec 2026)
   show_phone: false
