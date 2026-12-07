@@ -282,3 +282,4 @@ code { font-size: .9em; }
 .course-photo figcaption { color: var(--slate); font-size: .85rem; margin-top: .4rem; }
 #grelp .course-body { grid-template-columns: minmax(0, 1fr) 18rem; }
 @media (max-width: 760px) { #grelp .course-body { grid-template-columns: 1fr; } }
+.spot-summary { max-width: 34rem; margin: .9rem 0 0; font-size: .98rem; line-height: 1.55; color: rgba(255,255,255,.86); }
