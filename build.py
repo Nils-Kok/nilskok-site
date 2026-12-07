@@ -102,7 +102,11 @@ _mp = [dict(m, kind="coverage", sort=str(m["date"])) for m in media] + \
        for p in D["popular"]]
 recent_mp = sorted(_mp, key=lambda m: m["sort"], reverse=True)[:3]
 
+import hashlib
+ASSET_V = {f: hashlib.md5(open(f'assets/{f}','rb').read()).hexdigest()[:8] for f in ('site.css','research.js')}
+
 ctx = dict(
+    ASSET_V=ASSET_V,
     P=D["profile"], career=D["career"], honors=D["honors"], teaching=D["teaching"], speaking=D["speaking"],
     service=D["service"], reports=D["reports"], popular=D["popular"], papers=papers, themes=themes,
     published=sorted([p for p in papers if p["kind"] == "article"], key=lambda p: (not p.get("forthcoming"), -(p["year"] if isinstance(p["year"], int) else 9999))),
