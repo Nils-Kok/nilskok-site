@@ -92,6 +92,7 @@ else:
     _pick = {"id": None}
 SPOT = next((p for p in papers if p["id"] == _pick["id"]), None)
 SPOT_NOTE = _pick.get("note")
+SPOT_SUMMARY = _pick.get("summary")
 
 _dated = [dict(e, upcoming=dt.date.fromisoformat(str(e["date"])) >= TODAY) for e in eng if e.get("date")]
 recent_events = sorted(_dated, key=lambda e: str(e["date"]), reverse=True)[:3]
@@ -108,7 +109,7 @@ ctx = dict(
     working=[p for p in papers if p["kind"] == "working"], chapters=[p for p in papers if p["kind"] == "chapter"],
     media=media, upcoming=upcoming, past=past, stages=STAGES, year=TODAY.year,
     papers_json=json.dumps([{k: p.get(k) for k in ("id", "title", "year", "venue", "volume", "stage", "round", "stage_label", "authors", "themes", "link", "link_label", "kind")} for p in papers], ensure_ascii=False),
-    built=TODAY.isoformat(), MH=D.get("media_header"), SPOT=SPOT, SPOT_NOTE=SPOT_NOTE, recent_events=recent_events, recent_mp=recent_mp,
+    built=TODAY.isoformat(), MH=D.get("media_header"), SPOT=SPOT, SPOT_NOTE=SPOT_NOTE, SPOT_SUMMARY=SPOT_SUMMARY, recent_events=recent_events, recent_mp=recent_mp,
 )
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
