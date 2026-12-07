@@ -54,5 +54,5 @@
 {% endblock %}
 {% block scripts %}
 <script>window.PAPERS = {{ papers_json|safe }};</script>
-<script src="assets/research.js"></script>
+<script src="assets/research.js?v={{ ASSET_V['research.js'] }}"></script>
 {% endblock %}
