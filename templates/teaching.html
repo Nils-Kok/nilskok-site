@@ -1,7 +1,7 @@
 {% extends "base.html" %}{% from "_macros.html" import img %}
 {% block title %}Teaching | {{ P.name }}{% endblock %}
 {% block main %}
-<section class="photo-hero align-left compact" style="--focus: 50% 72%">
+<section class="photo-hero align-left compact" style="--focus: {{ teaching.hero.focus or '50% 72%' }}">
   {{ img(teaching.hero.file, teaching.hero.alt, 'photo-hero-img', eager=true) }}
   <div class="photo-hero-text">
     <h1>Teaching</h1>
