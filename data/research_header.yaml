@@ -7,6 +7,7 @@ queue:
   - id: subsidies-and-social-spillovers-in-solar-panel-adoption
     note: "One subsidised household spreads solar adoption through its family network: a programme for 4,200 homes led to as many as 80,000 extra installations."
   - id: the-impact-of-financial-incentives-on-technology-adoption-ev
+    summary: "In 2008, a Dutch solar subsidy was oversubscribed and a lottery decided which applicants received it. Winning the lottery raised the chance of installing panels by 25 percentage points, led to larger systems and brought installation forward by about six months; accepted households drew about 10 percent less electricity from the grid. Counting the panels that followed in their neighbourhoods, each euro of public money produced between 3.29 and 5.05 euros in social benefits."
   - id: the-impact-of-minimum-energy-performance-standards-on-the-co
     note: "What the Dutch label-C obligation did to office energy performance and prices."
   - id: climate-risk-and-the-insurability-of-commercial-real-estate
