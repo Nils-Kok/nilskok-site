@@ -227,7 +227,7 @@ code { font-size: .9em; }
 .gloss { font-size: .95rem; color: rgba(255,255,255,.75); font-style: italic; font-family: var(--serif); margin-top: .75rem; }
 .research-hero { background: var(--ink); }
 .research-hero::after { background: linear-gradient(90deg, rgba(22,32,42,1) 0%, rgba(22,32,42,.92) 38%, rgba(22,32,42,.2) 75%); }
-.hero-scale-bg { position: absolute; inset: 0; display: grid; align-content: center; gap: 1.1rem; padding-left: 38%; }
+.hero-scale-bg { position: absolute; inset: 0; display: grid; align-content: center; gap: 1.1rem; padding-left: max(38%, calc(max(0px, (100vw - 72rem) / 2) + 1.5rem + 27rem)); }
 .hero-scale-bg span { display: block; height: clamp(2.2rem, 5vw, 3.6rem); width: calc(var(--w) * .9); background: var(--c); clip-path: polygon(0 0, calc(100% - 2.2rem) 0, 100% 50%, calc(100% - 2.2rem) 100%, 0 100%); opacity: .9; }
 .research-hero .headline p { font-size: clamp(1.8rem, 3.4vw, 2.7rem); }
 .research-hero .headline a { color: #fff; text-decoration: none; }
