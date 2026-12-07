@@ -152,6 +152,13 @@
   lang: nl
   type: tv
   verified: 'NPO episode page names Nils as studio guest. CHECK date: inferred from the episode topics, not stated on the page.'
+- date: '2022-06-16'
+  outlet: Universiteit van Nederland
+  title: Hoe maakt slechte ventilatie je dommer?
+  url: https://www.universiteitvannederland.nl/college/hoe-maakt-slechte-ventilatie-je-dommer
+  lang: nl
+  type: video lecture
+  verified: Nils supplied; date from the page
 - date: '2022-02-23'
   outlet: Het Financieele Dagblad
   title: Onderverhuur en samenwonen kunnen woningtekort voor 'flink deel' oplossen
