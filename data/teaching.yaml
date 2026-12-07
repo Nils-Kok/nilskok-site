@@ -135,9 +135,9 @@ featured:
   - - Participants
     - Senior professionals, typically 15–30 years of experience
   photo:
-    file: grelp-debate-2025
-    alt: Participants of the Global Real Estate Leaders Program debating a proposition in class, with PRO and CON whiteboards
-    caption: Global Leaders Program, Debate session, Spring 2025
+    file: grelp-mit-2025
+    alt: Global Real Estate Leaders Program participants in front of the MIT Great Dome, fall module
+    caption: Fall module at MIT
 - id: alternatives
   name: Alternative Investments
   level: BSc, School of Business and Economics
@@ -165,6 +165,7 @@ featured:
   paras:
   - Master's course on real estate investment, financing and markets.
 hero:
-  file: grelp-mit-2025
-  alt: Global Real Estate Leaders Program participants in front of the MIT Great Dome, fall module
-  credit: Global Real Estate Leaders Program, fall module at MIT
+  file: grelp-debate-2025
+  alt: Participants of the Global Real Estate Leaders Program debating a proposition in class, with PRO and CON whiteboards
+  credit: Global Leaders Program, Debate session, Spring 2025
+  focus: 50% 45%
