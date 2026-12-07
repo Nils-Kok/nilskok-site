@@ -98,8 +98,8 @@ a.ptitle:hover { color: var(--link); text-decoration: underline; }
 .chips button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .chips .dot { width: .65rem; height: .65rem; background: var(--c); clip-path: polygon(0 0, 60% 0, 100% 50%, 60% 100%, 0 100%); }
 .count { margin: 0; color: var(--slate); font-size: .9rem; }
-.yeargroup { display: grid; grid-template-columns: 5rem minmax(0, var(--col)); gap: 1rem; border-bottom: 1px solid var(--rule); padding: 1.25rem 0; }
-.yeargroup h3 { margin: .9rem 0 0; font-size: 1.25rem; color: var(--slate); font-variant-numeric: tabular-nums; }
+.yeargroup { display: grid; grid-template-columns: 8.5rem minmax(0, var(--col)); gap: 1rem; border-bottom: 1px solid var(--rule); padding: 1.25rem 0; }
+.yeargroup h3 { margin: .9rem 0 0; font-size: 1.15rem; line-height: 1.25; color: var(--slate); font-variant-numeric: tabular-nums; }
 .yeargroup .papers { margin: 0; }
 .empty { padding: 2rem 0; }
 
