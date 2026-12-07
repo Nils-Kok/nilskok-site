@@ -19,7 +19,6 @@
 {% for t in themes %}
   <li style="--w:{{ t.pct }}%" class="lv-{{ t.label }}">
     {% if linked %}<a href="research.html?theme={{ t.slug }}">{% endif %}
-      <span class="lv">{{ t.label }}</span>
       <span class="ln">{{ t.name }}</span>
       <span class="lc">{{ t.count }}</span>
     {% if linked %}</a>{% endif %}
