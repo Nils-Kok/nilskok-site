@@ -2,7 +2,7 @@
 {% block title %}Media and policy | {{ P.name }}{% endblock %}
 {% block main %}
 {% set H = MH.headlines[MH.use] %}
-<section class="photo-hero align-left compact news-hero" style="--focus: {{ MH.photo.focus }}">
+<section class="photo-hero align-left compact news-hero{% if MH.photo.tone == 'light' %} hero-light{% endif %}" style="--focus: {{ MH.photo.focus }}">
   {{ img(MH.photo.file, MH.photo.alt, 'photo-hero-img', eager=true) }}
   <div class="photo-hero-text">
     <p class="eyebrow-title">Media and policy</p>
