@@ -2,15 +2,15 @@
 use: 0
 photo: {file: portrait-studio-2023-wide, alt: "Portrait of Nils Kok in a tweed jacket, holding a coffee cup, against a white background", focus: "70% 30%", tone: light, credit: "Photo: Maastricht University"}
 headlines:
-  - text: "Natuurlijk gaat beleggingswaarde Nederlandse woningen naar beneden"
-    lang: nl
-    gloss: "Of course the investment value of Dutch homes is going down"
+  - text: "Of course the investment value of Dutch homes is going down"
+    lang: en
+    gloss: "Translated from Dutch: “Natuurlijk gaat beleggingswaarde Nederlandse woningen naar beneden”"
     source: Vastgoedmarkt
     date: 2026-09-14
     url: https://www.vastgoedmarkt.nl/210984/nils-kok-natuurlijk-gaat-beleggingswaarde-nederlandse-woningen-naar-beneden
-  - text: "Ik heb er geen enkele twijfel over dat deze resultaten voor heel Nederland gelden"
-    lang: nl
-    gloss: "I have no doubt that these results apply to the whole of the Netherlands"
+  - text: "I have no doubt that these results apply to the whole of the Netherlands"
+    lang: en
+    gloss: "Translated from Dutch: “Ik heb er geen enkele twijfel over dat deze resultaten voor heel Nederland gelden”"
     source: Pointer (KRO-NCRV) and EW, on heat in primary schools
     date: 2026-11
     url: null
