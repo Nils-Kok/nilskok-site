@@ -1,6 +1,6 @@
 # Headline shown over the photo at the top of "In the news". Pick one by setting `use`.
 use: 0
-photo: {file: portrait-brick-2016, alt: "Black and white portrait of Nils Kok against a dark brick wall", focus: "50% 30%", credit: "Photo: Nina Crebas"}
+photo: {file: portrait-studio-2023-wide, alt: "Portrait of Nils Kok in a tweed jacket, holding a coffee cup, against a white background", focus: "70% 30%", tone: light, credit: "Photo: Maastricht University"}
 headlines:
   - text: "Natuurlijk gaat beleggingswaarde Nederlandse woningen naar beneden"
     lang: nl
