@@ -1,5 +1,6 @@
 - id: ventilation-and-human-capital-formation-evidence-from-a-larg
   title: 'Ventilation and Human Capital Formation: Evidence from a Large Field Study in Primary Schools'
+  url: https://doi.org/10.2139/ssrn.4296077
   stage: revise_resubmit
   target_journal: 'AEJ: Applied Economics'
   coauthors:
@@ -14,6 +15,7 @@
     journal: 'AEJ: Applied Economics'
 - id: institutional-allocation-to-real-estate-global-evidence
   title: 'Institutional Allocation to Real Estate: Global Evidence'
+  url: https://ideas.repec.org/p/arz/wpaper/eres2023_74.html
   stage: revise_resubmit
   target_journal: Real Estate Economics
   coauthors:
@@ -93,6 +95,7 @@
 - id: indoor-environment-student-satisfaction-and-learning-perform
   title: 'Indoor Environment, Student Satisfaction, and Learning Performance: Evidence from a Large-Scale Field
     Experiment in University Classrooms'
+  url: https://www.iza.org/publications/dp18697
   stage: working_paper
   target_journal: null
   coauthors:
