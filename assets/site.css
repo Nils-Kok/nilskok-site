@@ -283,3 +283,14 @@ code { font-size: .9em; }
 #grelp .course-body { grid-template-columns: minmax(0, 1fr) 18rem; }
 @media (max-width: 760px) { #grelp .course-body { grid-template-columns: 1fr; } }
 .spot-summary { max-width: 34rem; margin: .9rem 0 0; font-size: .98rem; line-height: 1.55; color: rgba(255,255,255,.86); }
+
+/* Light hero: photo on a pale studio background, dark text */
+.photo-hero.hero-light { color: var(--ink); background: #f8f9fb; }
+.photo-hero.hero-light::after { background: none; }
+.hero-light .eyebrow-title, .hero-light .headline footer { color: rgba(20,28,36,.72); }
+.hero-light .headline footer a, .photo-hero.hero-light a:not(.btn) { color: var(--ink); }
+.hero-light .gloss { color: rgba(20,28,36,.62); }
+.photo-hero.hero-light .credit { color: rgba(20,28,36,.55); }
+@media (max-width: 52rem) {
+  .photo-hero.hero-light::after { background: linear-gradient(0deg, rgba(248,249,251,.96) 18%, rgba(248,249,251,.75) 45%, rgba(248,249,251,0) 72%); }
+}
