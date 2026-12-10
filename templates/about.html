@@ -4,8 +4,8 @@
 <section class="photo-hero align-left compact" style="--focus: 50% 30%">
   {{ img(P.about_photo.file, P.about_photo.alt, 'photo-hero-img', eager=true) }}
   <div class="photo-hero-text">
-    <h1>About</h1>
-    <p class="lede">{{ P.title }}, {{ P.affiliation }}. {{ P.role_line }}.</p>
+    <h1 class="eyebrow-title">About</h1>
+    <div class="headline"><p>{{ P.title }}, {{ P.affiliation }}. {{ P.role_line }}.</p></div>
   </div>
   {% if P.about_photo.credit %}<p class="credit">{{ P.about_photo.credit }}</p>{% endif %}
 </section>
