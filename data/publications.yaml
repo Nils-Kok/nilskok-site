@@ -300,15 +300,16 @@
   doi: 10.1111/1540-6229.12317
   pdf: null
 - id: indoor-environmental-quality-and-human-performance-evidence-
-  title: 'Indoor Environmental Quality and Human Performance: Evidence from a Large-Scale Field Study'
+  title: 'Indoor Environmental Quality and Learning Outcomes: Protocol on Large-Scale Sensor Deployment in Schools'
   year: 2020
   journal: BMJ Open
   volume: null
   coauthors:
-  - Piet Eichholtz
   - Juan Palacios
+  - Piet Eichholtz
+  - M. Willeboordse
   status: published
-  doi: null
+  doi: 10.1136/bmjopen-2019-031233
   pdf: null
 - id: environmental-performance-of-commercial-real-estate-new-insi
   title: 'Environmental Performance of Commercial Real Estate: New Insights into Energy Efficiency Improvements'
