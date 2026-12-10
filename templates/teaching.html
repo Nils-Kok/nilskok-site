@@ -4,8 +4,8 @@
 <section class="photo-hero align-left compact" style="--focus: {{ teaching.hero.focus or '50% 72%' }}">
   {{ img(teaching.hero.file, teaching.hero.alt, 'photo-hero-img', eager=true) }}
   <div class="photo-hero-text">
-    <h1>Teaching</h1>
-    <p class="lede">{{ teaching.intro }}</p>
+    <h1 class="eyebrow-title">Teaching</h1>
+    <div class="headline"><p>{{ teaching.headline }}</p></div>
   </div>
   {% if teaching.hero.credit %}<p class="credit">{{ teaching.hero.credit }}</p>{% endif %}
 </section>
