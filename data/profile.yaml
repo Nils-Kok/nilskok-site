@@ -8,7 +8,7 @@ address: School of Business and Economics, Tongersestraat 53, 6211 LM Maastricht
 # Phone numbers deliberately left off the public site.
 links:
   linkedin: https://www.linkedin.com/in/nilskok/
-  scholar: null      # add Google Scholar profile URL
+  scholar: https://scholar.google.com/citations?user=boaam9sAAAAJ
   ssrn: null         # add SSRN author page
   orcid: null        # add ORCID iD
   mcre: https://www.maastrichtrealestate.com
