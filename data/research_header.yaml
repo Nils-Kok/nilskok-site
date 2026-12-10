@@ -6,6 +6,7 @@ start_week: 2026-11-30
 queue:
   - id: subsidies-and-social-spillovers-in-solar-panel-adoption
     note: "One subsidised household spreads solar adoption through its family network: a programme for 4,200 homes led to as many as 80,000 extra installations."
+    summary: "The lottery behind the 2008–2010 Dutch solar subsidy decided at random which households received it, and so also which of their relatives, neighbours and colleagues got a nudge. Administrative data on owner-occupied homes from 2007 to 2021 show that a subsidised family member raised the chance of installing panels by 0.80 percentage points, a stronger effect per person than living next to a winner. Counting these spillovers raises the value of each euro of subsidy by 18 to 28 percent."
   - id: the-impact-of-financial-incentives-on-technology-adoption-ev
     summary: "In 2008, a Dutch solar subsidy was oversubscribed and a lottery decided which applicants received it. Winning the lottery raised the chance of installing panels by 25 percentage points, led to larger systems and brought installation forward by about six months; accepted households drew about 10 percent less electricity from the grid. Counting the panels that followed in their neighbourhoods, each euro of public money produced between 3.29 and 5.05 euros in social benefits."
   - id: the-impact-of-minimum-energy-performance-standards-on-the-co

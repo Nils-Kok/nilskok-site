@@ -128,7 +128,8 @@
     stage: in_progress
     journal: null
 - id: subsidies-and-social-spillovers-in-solar-panel-adoption
-  title: Subsidies and Social Spillovers in Solar Panel Adoption
+  title: Subsidy-induced Social Spillovers in Solar Panel Adoption
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7650338
   stage: working_paper
   target_journal: null
   coauthors:
