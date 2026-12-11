@@ -295,3 +295,13 @@ code { font-size: .9em; }
   .photo-hero.hero-light::after { background: linear-gradient(0deg, rgba(248,249,251,.96) 18%, rgba(248,249,251,.75) 45%, rgba(248,249,251,0) 72%); }
 }
 
+
+/* Older items folded away */
+details.more { margin-top: 1.25rem; max-width: var(--col); }
+details.more > summary { cursor: pointer; display: inline-block; padding: .55rem 1rem; border: 1px solid var(--rule); border-radius: 2px; font-size: .95rem; color: var(--ink); list-style: none; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::after { content: " +"; color: var(--slate); }
+details.more[open] > summary::after { content: " −"; }
+details.more > summary:hover { border-color: var(--ink); }
+details.more > summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+details.more[open] > summary { margin-bottom: .75rem; }
