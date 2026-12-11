@@ -1,4 +1,4 @@
-name: News watch
+name: News and paper watch
 on:
   schedule:
     - cron: "17 4 * * *"   # nightly, 05:17 Amsterdam (winter)
@@ -15,15 +15,21 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install pyyaml
       - run: python tools/news_watch.py
+      - run: python tools/paper_watch.py
       # One standing pull request collects candidates. Review data/media_pending.yaml in it,
       # set decision: yes / no, and merge. The deploy workflow then publishes the approved items.
       - uses: peter-evans/create-pull-request@v6
         with:
           branch: news-candidates
           title: "News candidates to review"
-          commit-message: "News watch: new candidates"
+          commit-message: "News and paper watch: new candidates"
           body: |
             New press mentions found. Open `data/media_pending.yaml`, set `decision: yes` or `decision: no`
             for each item (higher `relevance` = more likely to be about you), then merge.
             Items left on `pending` stay in the queue.
-          add-paths: data/media_pending.yaml
+
+            New papers found in Crossref are in `data/papers_pending.yaml`. These are not published
+            automatically: approved papers are added to the publication lists by hand.
+          add-paths: |
+            data/media_pending.yaml
+            data/papers_pending.yaml
