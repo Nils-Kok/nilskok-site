@@ -48,8 +48,7 @@ def doi_of(s):
 
 def fetch():
     since = (dt.date.today() - dt.timedelta(days=LOOKBACK_DAYS)).isoformat()
-    params = {"query.author": "Nils Kok", "filter": f"from-created-date:{since}", "rows": "100",
-              "select": "DOI,title,author,container-title,created,type,institution,publisher", "mailto": MAILTO}
+    params = {"query.author": "Nils Kok", "filter": f"from-created-date:{since}", "rows": "100", "mailto": MAILTO}
     url = API + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": f"nilskok-site paper-watch (mailto:{MAILTO})"})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -73,8 +72,9 @@ def main(items=None):
         try:
             items = fetch()
         except Exception as e:
-            print(f"warn: crossref: {e}", file=sys.stderr)
-            return
+            body = getattr(e, "read", lambda: b"")()[:300]
+            print(f"warn: crossref: {e} {body!r}", file=sys.stderr)
+            items = []
     new = []
     for it in items:
         doi = (it.get("DOI") or "").lower()
