@@ -20,7 +20,14 @@
 <section class="block">
   <h2>Coverage and interviews</h2>
 {% if media %}
-<ul class="newslist long">{% for m in media %}{{ news(m) }}{% endfor %}</ul>
+{% set my = (media|map(attribute='date')|map('string')|map('truncate', 4, True, '')|map('int')|list) %}
+{% set mcut = year if year in my else my|max %}
+<ul class="newslist long">{% for m in media if (m.date|string)[:4]|int >= mcut %}{{ news(m) }}{% endfor %}</ul>
+{% set ns = namespace(n=0) %}{% for m in media if (m.date|string)[:4]|int < mcut %}{% set ns.n = ns.n + 1 %}{% endfor %}
+{% if ns.n %}<details class="more">
+  <summary>Earlier coverage, {{ ns.n }} items</summary>
+  <ul class="newslist long">{% for m in media if (m.date|string)[:4]|int < mcut %}{{ news(m) }}{% endfor %}</ul>
+</details>{% endif %}
 {% else %}
 <p class="muted">No coverage has been approved yet. New items are checked nightly and appear here after review.</p>
 {% endif %}
@@ -28,8 +35,14 @@
 <section class="block" id="policy-writing">
   <h2>Policy writing</h2>
   <p class="muted">Short pieces translating the research for Dutch policymakers, mostly in <i>ESB (Economisch Statistische Berichten)</i>. In Dutch.</p>
-  <ul class="newslist long" lang="nl">{% for r in popular %}
-    <li class="news"><time>{{ r.year }}</time><span><a href="{{ r.url or 'https://esb.nu/?s=' ~ (r.title|urlencode) }}">{{ r.title }}</a> <span class="outlet">{{ 'ESB' if 'Economisch' in r.outlet else r.outlet }}{% if r.coauthors %}, with {{ r.coauthors|join(', ') }}{% endif %}</span></span></li>{% endfor %}
-  </ul>
+{% macro pol(r) %}<li class="news"><time>{{ r.year }}</time><span><a href="{{ r.url or 'https://esb.nu/?s=' ~ (r.title|urlencode) }}">{{ r.title }}</a> <span class="outlet">{{ 'ESB' if 'Economisch' in r.outlet else r.outlet }}{% if r.coauthors %}, with {{ r.coauthors|join(', ') }}{% endif %}</span></span></li>{% endmacro %}
+{% set py = popular|map(attribute='year')|map('int')|list %}
+{% set pcut = year if year in py else py|max %}
+  <ul class="newslist long" lang="nl">{% for r in popular if r.year|int >= pcut %}{{ pol(r) }}{% endfor %}</ul>
+{% set ns2 = namespace(n=0) %}{% for r in popular if r.year|int < pcut %}{% set ns2.n = ns2.n + 1 %}{% endfor %}
+{% if ns2.n %}<details class="more">
+  <summary>Earlier policy writing, {{ ns2.n }} pieces</summary>
+  <ul class="newslist long" lang="nl">{% for r in popular if r.year|int < pcut %}{{ pol(r) }}{% endfor %}</ul>
+</details>{% endif %}
 </section>
 {% endblock %}
