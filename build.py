@@ -117,7 +117,12 @@ ctx = dict(
 )
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
-env.filters["d"] = lambda v: dt.date.fromisoformat(str(v)).strftime("%-d %b %Y") if v else ""
+def _fmt_date(v):
+    s = str(v or "")
+    if len(s) == 7:                                   # YYYY-MM: day unknown
+        return dt.date.fromisoformat(s + "-01").strftime("%b %Y")
+    return dt.date.fromisoformat(s).strftime("%-d %b %Y") if s else ""
+env.filters["d"] = _fmt_date
 if OUT.exists():
     shutil.rmtree(OUT)
 OUT.mkdir()
