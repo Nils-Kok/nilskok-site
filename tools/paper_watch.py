@@ -43,7 +43,10 @@ def same_title(a, b):
 
 def doi_of(s):
     m = re.search(r"10\.\d{4,9}/\S+", s or "")
-    return m.group(0).rstrip(").,").lower() if m else None
+    if m:
+        return m.group(0).rstrip(").,").lower()
+    m = re.search(r"ssrn\.com/.*abstract_id=(\d+)", s or "")      # SSRN abstract page -> its DOI
+    return f"10.2139/ssrn.{m.group(1)}" if m else None
 
 
 def fetch():
@@ -81,13 +84,15 @@ def main(items=None):
         authors = it.get("author") or []
         if not doi or doi in known or not any(is_nils_kok(a) for a in authors):
             continue
-        title = " ".join(it.get("title") or []).strip()
+        title = re.sub(r"&amp;nbsp;|&nbsp;|\s+", " ", " ".join(it.get("title") or [])).strip()
         if not title or any(same_title(title, t) for t in pub_titles):
             continue                                    # already on the site under another DOI
         others = [f"{a.get('given', '')} {a.get('family', '')}".strip() for a in authors if not is_nils_kok(a)]
         shared = sorted({a.get("family", "") for a in authors if (a.get("family") or "").lower() in coauthors})
         text = title.lower()
         rel = 2 * len(shared) + sum(w in text for w in TOPIC)
+        if rel == 0:
+            continue                                    # no known coauthor, no topic word: another Nils Kok
         venue = " ".join(it.get("container-title") or []) or it.get("publisher") or (it.get("institution") or [{}])[0].get("name", "")
         created = (it.get("created") or {}).get("date-time", "")[:10]
         match = next((w.get("title") for w in wps if same_title(title, w.get("title"))), None)
