@@ -1,2 +1,100 @@
 # Set decision to yes or no, then commit. yes -> media.yaml, no -> media_rejected.yaml (never shown again).
-[]
+- date: '2015-10-27'
+  outlet: University of Guelph
+  title: Real Estate and Housing professor Avis Devine examines benefits of environmentally friendly office buildings
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmNrV05KZTAxWWNGb0xFOC03dVJDQTZXSjdPbmxXWTBFMVZZTWFUZk1ycmFmMHV2RHp2aW9kMFNZQmlBckhaUDluNFRkX05MRmhBYWFrQTZBTXlfQWs4bHBDYTkwOEpOUm95UWxqTmxKZkhZSndlMkMteHd4WE5GU3hDNlBIVmR5QXJUbkxFNXdXNDlTeVZPdXRjeVNTdTJRbmRhcWtyUUpsTkllVzFVNVF5VXVRSlRnTlk5VA?oc=5
+  lang: en
+  snippet: ' Real Estate and Housing professor Avis Devine examines benefits of environmentally friendly office buildings &nbsp;&nbsp; University of Guelph '
+  relevance: 3
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2023-08-31'
+  outlet: esb.nu
+  title: Plicht voor energielabel C voor kantoren lijkt gewenst effect te hebben
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1JXODFQdUFvcl9BMFFnV1JnYV9oOHNHOWp2VkIzc3pxOTVGdlZMcDMyaXFHeFd5a3oydDIycjRJYjZqWXZzcHg1dUl1dnRxem1KbUpJSFZOVjYzclhvZ3Zzbml0eVpkM3FBalkzb0VxS2RMWmZ4OVJRSWZCYVg5M2xmYy1xakpPcUlISXNHdw?oc=5
+  lang: nl
+  snippet: ' Plicht voor energielabel C voor kantoren lijkt gewenst effect te hebben &nbsp;&nbsp; esb.nu '
+  relevance: 2
+  decision: pending
+  found_by: '"Nils Kok" vastgoed OR woningmarkt OR energielabel OR hoogleraar'
+- date: '2026-03-16'
+  outlet: Nature
+  title: The impact of minimum energy performance standards on the commercial real estate market
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE95bUN2SXVkZ1RLNFV4MkFTQjA3OHI4UFR0azY4NGhfNjFHeDNpb2xGa3Y4MlQxcWRUWTEwR2dpaUdSbTZNMUxVOEQyX1FfNF9OdkE1OU8xUEJrLWg1Z3gw?oc=5
+  lang: en
+  snippet: ' The impact of minimum energy performance standards on the commercial real estate market &nbsp;&nbsp; Nature '
+  relevance: 2
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2017-11-03'
+  outlet: Nareit
+  title: REESA Meets in New York
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE54Mzc1SGNmNUhmSUhobkNWczJXZ042VTktRmU1UGQ3ZmFQMjNQMGNLS2pod09aamZIaUN5eWJFTndVQlFiTUlDdzkwMkU1VmVfVzBYRHA3TUJVMDVNdmVza2N3ZHR4eVB6YmdJdHBueTJySm1lU1pma2cxbw?oc=5
+  lang: en
+  snippet: ' REESA Meets in New York &nbsp;&nbsp; Nareit '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2019-02-24'
+  outlet: Paperjam
+  title: Sustainability in the real estate sector
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE4wNmxIaXN5RWlEYWtRbDZIRW5GUlRNVldLTENxRnM2NUxnUEZHRDhLS1JqYnpvN2JQWGdUQ0NEc2FWdnVaMjBvQzB2OGhQMENsdVpjT1Ryd21UeDgzRmUtOEdtalB1bzlVRktIVXZFYzNZU0RqdmhSeDlUOE4?oc=5
+  lang: en
+  snippet: ' Sustainability in the real estate sector &nbsp;&nbsp; Paperjam '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2025-11-21'
+  outlet: NRC - Nieuws, achtergronden en onderzoeksjournalistiek
+  title: Opinie | Bouw standaardwoningen, zo kunnen we uit de woningcrisis komen
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0k4WFIxOUMzUi1iYWF3VDVqeHk5M3pYMWNrM2dtUHBxLUNjRWYyT05LUndsMU1hNkVuRDV0am15S2lqZVJpVkVqcXV0QjZYNjh3V0kzZ1ZyNWlNUGR4VUVJMndHeXo4VUNCQkZFTVhFLTlScFNzS3NBSm1mNFA1TUl0NEpxcnRMTjQ1R211emp3cjlVM3NLWjQ5bFlwamRBOHR5WlRoRy1XSEk?oc=5
+  lang: nl
+  snippet: ' Opinie | Bouw standaardwoningen, zo kunnen we uit de woningcrisis komen &nbsp;&nbsp; NRC - Nieuws, achtergronden en onderzoeksjournalistiek '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" vastgoed OR woningmarkt OR energielabel OR hoogleraar'
+- date: '2026-12-11'
+  outlet: Index Fund Advisors, Inc.
+  title: 'Two and Twenty in Private Real Estate: What the Research Says'
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZlhIUENocTFLRExFeTYtaER6NUMybkwzcFVNM2Z5WkhiR29qNzBsNGtaMFkzR0lHSTBOZHY3ZUs1SHpNb2JkUlRIMjZ2cF8tSzEzUUtQOTFOQVJDUVEwVnYxMEFvbTd5ZU9pb0hjRllVNWVDZHNOV2lOc0x2aWM?oc=5
+  lang: en
+  snippet: ' Two and Twenty in Private Real Estate: What the Research Says &nbsp;&nbsp; Index Fund Advisors, Inc. '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2015-07-06'
+  outlet: The Construction Specifier
+  title: Study finds fewer small office buildings categorized ‘green’
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxNWmd6dG0tS04zTU1yRGpROTY3Z3R5Q3NiWGFoM25HTU56cnZKNmFwSmNxUk1UdzlUbkYxZ1ZwcnZUYmx4Z3JGVVg5VXRSMUFUNkwxc2E2VDJrNzB2Q09qaVZMZXE2cXRYWkViTmZkMmhncDFiZ3hfZzc0SnU2MlBFUHgza3dDei1XX01fbXlNeGlrWWNkRUdaWnFPMUR5QQ?oc=5
+  lang: en
+  snippet: ' Study finds fewer small office buildings categorized ‘green’ &nbsp;&nbsp; The Construction Specifier '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2015-10-08'
+  outlet: NYU Stern
+  title: Event | Fourth Annual CREFR Fall Symposium 2015
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxOMUhDYXBNQVRVdHZpZFctZGkxaEdreXZNbGFYczZiMzRHUkFLamFXLWNNeWFTUGtWZk5BcVBIaER5cWxiSkZzc0c3RUx1a3JVUVRJUlNnRVJPMHlYWHZPZk9RUEJEM01HRmNKaUgtOW9xcHdlYW1mWDh0dlFFdUVTQ0k3cjFxWmhMNU5QTlZPMFl6WWsyVF9WbXlRQ0J6SldZd013QzhiMlB0X21uWnA1VlRUQjJzblNfV2FaS3BVT3JXZFBjRW9Vc2ZaYnJEQQ?oc=5
+  lang: en
+  snippet: ' Event | Fourth Annual CREFR Fall Symposium 2015 &nbsp;&nbsp; NYU Stern '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" GRESB OR "energy efficiency" OR "climate risk"'
+- date: '2017-07-06'
+  outlet: Crain's Chicago Business
+  title: When it comes to green, Chicago's in the lead
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpvbkdLdXJPWFpORlJKRzNaRzhjMjNYaU9qYnpZbTJTRk1NUFdIalZaeFlWNnB2UEJ0MXBIV3QyMFhIS0dZdHJMUnNfc3NVZENxb2xfdkxRQjBCemhkWHg1Y3p2d0d0RGdjUWNRMEdHMlBLQzVtN1lGZERNYzRaQVUzNVFCWlJLUWtRSHpJRThiRUg4WFBSWXhUV0k3Ti0tTUxWU2JVVWg?oc=5
+  lang: en
+  snippet: ' When it comes to green, Chicago''s in the lead &nbsp;&nbsp; Crain''s Chicago Business '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2020-04-06'
+  outlet: Observant Online
+  title: The first tutorial group starts at two-thirty in the morning
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPMDdrMmVocC13ckZpYUZ1VGtGZEpsN3lKRy1OT2k4UXhBRm8xeU43M2dlY1JlS2ZyTjhMalZQNTlTalBVRlBoRVA2NmE4dGxTcnhTbGpZUzUzN0staUtSREFWQTZRblMxLW9zclI4OVA3VmhJMmJyVUR3MDlORUxUc1MwN2s2RFVqV2hmdUZGRVo4ZHZiT0c0WlNzLS0yV2dIRlR6Y3JzM3l3RWRnMGtmRU14TlRkdzVldmRaQk15RQ?oc=5
+  lang: en
+  snippet: ' The first tutorial group starts at two-thirty in the morning &nbsp;&nbsp; Observant Online '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
