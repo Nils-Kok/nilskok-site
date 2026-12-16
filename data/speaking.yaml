@@ -4,7 +4,7 @@ engagements:
   event: Paris Proof Congres 2026 (DGBC)
   city: The Hague
   url: https://www.dgbc.nl/agenda/paris-proof-congres-2026/
-  note: Main-stage speaker. CHECK role and title.
+  note: Main-stage keynote.
 - date: '2026-11-12'
   type: keynote
   event: 'INREV Academy Day: Trends shaping European real estate'
@@ -166,7 +166,7 @@ hero_photo:
   focus: 35% 40%
   check: Confirm photographer credit and permission with IPE.
 gallery:
-- event: Talk, Paris Proof Congres 2026 (DGBC), The Hague, December 2026
+- event: Keynote, Paris Proof Congres 2026 (DGBC), The Hague, December 2026
   credit: 'Photos: Dutch Green Building Council'
   check: DGBC Flickr album, all rights reserved; confirm DGBC is fine with use on the site.
   photos:
