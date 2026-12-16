@@ -25,6 +25,13 @@ jobs:
             git config user.name "site-bot"; git config user.email "site-bot@users.noreply.github.com"
             git commit -am "Apply media decisions" && git push
           fi
+      - name: Fetch new photos
+        run: |
+          python tools/fetch_photos.py
+          if [ -n "$(git status --porcelain assets/img)" ]; then
+            git config user.name "site-bot"; git config user.email "site-bot@users.noreply.github.com"
+            git add assets/img && git commit -m "Add fetched photos" && git push
+          fi
       - run: python build.py
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
