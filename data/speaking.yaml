@@ -166,6 +166,22 @@ hero_photo:
   focus: 35% 40%
   check: Confirm photographer credit and permission with IPE.
 gallery:
+- event: Talk, Paris Proof Congres 2026 (DGBC), The Hague, December 2026
+  credit: 'Photos: Dutch Green Building Council'
+  check: DGBC Flickr album, all rights reserved; confirm DGBC is fine with use on the site.
+  photos:
+  - file: stage-dgbc-2026-pointing
+    src: https://live.staticflickr.com/65535/55709647268_7f21f4f21f_b.jpg
+    alt: Nils Kok on stage at the Paris Proof Congres, pointing to a slide showing that green offices earn higher rents
+    orient: land
+  - file: stage-dgbc-2026-labels
+    src: https://live.staticflickr.com/65535/55708540387_d0d5990088_b.jpg
+    alt: Nils Kok presenting a slide on how energy labels are priced in the housing market
+    orient: land
+  - file: stage-dgbc-2026-wide
+    src: https://live.staticflickr.com/65535/55708538657_135f77142d_b.jpg
+    alt: Nils Kok speaking at the Paris Proof Congres, the audience in the foreground
+    orient: land
 - event: Conference chair, IPE Real Assets Infrastructure & Natural Capital Global Conference & Awards, Munich, September 2026
   credit: 'Photos: IPE Real Assets'
   photos:
