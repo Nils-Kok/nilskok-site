@@ -55,6 +55,12 @@ ventures:
   years: 2023–present
   summary: Largest pension fund for the Dutch construction industry.
   url: https://www.bpfbouw.nl
+- name: IE School of Architecture & Design
+  role: Member, International Committee
+  years: null
+  summary: Advises the Madrid school on strategy, curriculum and its response to shifts such as AI and climate change. Chaired by Ben van Berkel (UNStudio).
+  url: https://www.ie.edu/school-architecture-design/international-committee/
+  check: Start year not on the IE page; add when known.
 - name: Avignon Capital
   role: Senior Advisor
   years: 2022–2023
