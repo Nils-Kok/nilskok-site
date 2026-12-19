@@ -1,2 +1,109 @@
 # Set decision to yes or no, then commit. yes -> media.yaml, no -> media_rejected.yaml (never shown again).
-[]
+- date: '2015-10-27'
+  outlet: University of Guelph
+  title: Real Estate and Housing professor Avis Devine examines benefits of environmentally friendly office buildings
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmNrV05KZTAxWWNGb0xFOC03dVJDQTZXSjdPbmxXWTBFMVZZTWFUZk1ycmFmMHV2RHp2aW9kMFNZQmlBckhaUDluNFRkX05MRmhBYWFrQTZBTXlfQWs4bHBDYTkwOEpOUm95UWxqTmxKZkhZSndlMkMteHd4WE5GU3hDNlBIVmR5QXJUbkxFNXdXNDlTeVZPdXRjeVNTdTJRbmRhcWtyUUpsTkllVzFVNVF5VXVRSlRnTlk5VA?oc=5
+  lang: en
+  snippet: ' Real Estate and Housing professor Avis Devine examines benefits of environmentally friendly office buildings &nbsp;&nbsp; University of Guelph '
+  relevance: 3
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2025-05-13'
+  outlet: ESB
+  title: Overstromingsrisico beïnvloedt woningwaarde, maar impact is beperkt
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQcGVLLTZPVWRwZzdTZ3A1TlpCeS1HWkRKUF9pQVpOQjNTQVpQeE9LMVo5Wld0Vi1WR1JMNEQtUEdRZ0w0SUkyTWUxSXZnT1JNeDRwVV9icjRRcUo5Qm5EVVFERjhZQ2V2UFJicnpqUWlZY3NvRVprN0lDYm9qRVlRam5icnNFeFphT3c?oc=5
+  lang: nl
+  snippet: ' Overstromingsrisico beïnvloedt woningwaarde, maar impact is beperkt &nbsp;&nbsp; ESB '
+  relevance: 2
+  decision: pending
+  found_by: '"Nils Kok" vastgoed OR woningmarkt OR energielabel OR hoogleraar'
+- date: '2026-03-16'
+  outlet: Nature
+  title: The impact of minimum energy performance standards on the commercial real estate market
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE95bUN2SXVkZ1RLNFV4MkFTQjA3OHI4UFR0azY4NGhfNjFHeDNpb2xGa3Y4MlQxcWRUWTEwR2dpaUdSbTZNMUxVOEQyX1FfNF9OdkE1OU8xUEJrLWg1Z3gw?oc=5
+  lang: en
+  snippet: ' The impact of minimum energy performance standards on the commercial real estate market &nbsp;&nbsp; Nature '
+  relevance: 2
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2014-11-11'
+  outlet: Paperjam News
+  title: Sustainability in the real estate sector
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE4wNmxIaXN5RWlEYWtRbDZIRW5GUlRNVldLTENxRnM2NUxnUEZHRDhLS1JqYnpvN2JQWGdUQ0NEc2FWdnVaMjBvQzB2OGhQMENsdVpjT1Ryd21UeDgzRmUtOEdtalB1bzlVRktIVXZFYzNZU0RqdmhSeDlUOE4?oc=5
+  lang: en
+  snippet: ' Sustainability in the real estate sector &nbsp;&nbsp; Paperjam News '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2017-11-03'
+  outlet: Nareit
+  title: REESA Meets in New York
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE54Mzc1SGNmNUhmSUhobkNWczJXZ042VTktRmU1UGQ3ZmFQMjNQMGNLS2pod09aamZIaUN5eWJFTndVQlFiTUlDdzkwMkU1VmVfVzBYRHA3TUJVMDVNdmVza2N3ZHR4eVB6YmdJdHBueTJySm1lU1pma2cxbw?oc=5
+  lang: en
+  snippet: ' REESA Meets in New York &nbsp;&nbsp; Nareit '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2025-11-21'
+  outlet: NRC - Nieuws, achtergronden en onderzoeksjournalistiek
+  title: Opinie | Bouw standaardwoningen, zo kunnen we uit de woningcrisis komen
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0k4WFIxOUMzUi1iYWF3VDVqeHk5M3pYMWNrM2dtUHBxLUNjRWYyT05LUndsMU1hNkVuRDV0am15S2lqZVJpVkVqcXV0QjZYNjh3V0kzZ1ZyNWlNUGR4VUVJMndHeXo4VUNCQkZFTVhFLTlScFNzS3NBSm1mNFA1TUl0NEpxcnRMTjQ1R211emp3cjlVM3NLWjQ5bFlwamRBOHR5WlRoRy1XSEk?oc=5
+  lang: nl
+  snippet: ' Opinie | Bouw standaardwoningen, zo kunnen we uit de woningcrisis komen &nbsp;&nbsp; NRC - Nieuws, achtergronden en onderzoeksjournalistiek '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" vastgoed OR woningmarkt OR energielabel OR hoogleraar'
+- date: '2026-12-10'
+  outlet: Index Fund Advisors, Inc.
+  title: 'Two and Twenty in Private Real Estate: What the Research Says'
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZlhIUENocTFLRExFeTYtaER6NUMybkwzcFVNM2Z5WkhiR29qNzBsNGtaMFkzR0lHSTBOZHY3ZUs1SHpNb2JkUlRIMjZ2cF8tSzEzUUtQOTFOQVJDUVEwVnYxMEFvbTd5ZU9pb0hjRllVNWVDZHNOV2lOc0x2aWM?oc=5
+  lang: en
+  snippet: ' Two and Twenty in Private Real Estate: What the Research Says &nbsp;&nbsp; Index Fund Advisors, Inc. '
+  relevance: 1
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2015-07-06'
+  outlet: The Construction Specifier
+  title: Study finds fewer small office buildings categorized ‘green’
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxNWmd6dG0tS04zTU1yRGpROTY3Z3R5Q3NiWGFoM25HTU56cnZKNmFwSmNxUk1UdzlUbkYxZ1ZwcnZUYmx4Z3JGVVg5VXRSMUFUNkwxc2E2VDJrNzB2Q09qaVZMZXE2cXRYWkViTmZkMmhncDFiZ3hfZzc0SnU2MlBFUHgza3dDei1XX01fbXlNeGlrWWNkRUdaWnFPMUR5QQ?oc=5
+  lang: en
+  snippet: ' Study finds fewer small office buildings categorized ‘green’ &nbsp;&nbsp; The Construction Specifier '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2015-10-08'
+  outlet: NYU Stern
+  title: Event | Fourth Annual CREFR Fall Symposium 2015
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxOMUhDYXBNQVRVdHZpZFctZGkxaEdreXZNbGFYczZiMzRHUkFLamFXLWNNeWFTUGtWZk5BcVBIaER5cWxiSkZzc0c3RUx1a3JVUVRJUlNnRVJPMHlYWHZPZk9RUEJEM01HRmNKaUgtOW9xcHdlYW1mWDh0dlFFdUVTQ0k3cjFxWmhMNU5QTlZPMFl6WWsyVF9WbXlRQ0J6SldZd013QzhiMlB0X21uWnA1VlRUQjJzblNfV2FaS3BVT3JXZFBjRW9Vc2ZaYnJEQQ?oc=5
+  lang: en
+  snippet: ' Event | Fourth Annual CREFR Fall Symposium 2015 &nbsp;&nbsp; NYU Stern '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" real estate'
+- date: '2020-04-06'
+  outlet: Observant Online
+  title: The first tutorial group starts at two-thirty in the morning
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPMDdrMmVocC13ckZpYUZ1VGtGZEpsN3lKRy1OT2k4UXhBRm8xeU43M2dlY1JlS2ZyTjhMalZQNTlTalBVRlBoRVA2NmE4dGxTcnhTbGpZUzUzN0staUtSREFWQTZRblMxLW9zclI4OVA3VmhJMmJyVUR3MDlORUxUc1MwN2s2RFVqV2hmdUZGRVo4ZHZiT0c0WlNzLS0yV2dIRlR6Y3JzM3l3RWRnMGtmRU14TlRkdzVldmRaQk15RQ?oc=5
+  lang: en
+  snippet: ' The first tutorial group starts at two-thirty in the morning &nbsp;&nbsp; Observant Online '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2024-09-09'
+  outlet: Observant Online
+  title: 'Fresh air, fresh mind: “Focus on what works, not what feels good”'
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGpMU05TaWlzTGROcnk2R1VUQ0ROOUFEXzdnNlNBWDZ6V3ZndC1ld1pCVktCX2pTa29iSlFLYnZjOGhoWmtaelQwVXZEUGtSdTE3cjc2aS1RUjAzeElRMF9pTXZhWFhERkI2OXdnM1lvX0tINzR2Q1l5ZUhuQnZkc0NjME9NMW9jTzU2dkM0X1JGeGxxeWlKNHlqN1J5LXVMc2I5MldVaEI3cmt3U0owWGM0RmpIeUEza0ppRERCYw?oc=5
+  lang: en
+  snippet: ' Fresh air, fresh mind: “Focus on what works, not what feels good” &nbsp;&nbsp; Observant Online '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
+- date: '2026-09-14'
+  outlet: The Economic Times
+  title: In 2013, Bryan Cranston finished a 2,450-square-foot net-zero beach house in Ventura County with a rooftop
+  url: https://news.google.com/rss/articles/CBMi0AJBVV95cUxQV1BrSzBWSHhrVWJwRFF0NWJaY0lqVFV4ZGhMb3pUQUU1emtER19FOVN2TWZZMXZJMmhJUVh2SlR6VHRjcjBVbFRhRlhkcHpGYzcweGktNzRtT0tWYnVtaE1PWHB5ZTkyeEhKRGpvRzJNam9nMnpYby04WXRVbTZIalRuLWkxUnN6bUQyWl9HM3pvN3B2Mkh3NERjemp0YlYzeUpmVVBoWWZJUlFjdks4amRCUENjdmhzTWQ0Uy1oR3pyUHo5aHNrZkxCZU5td3lvYkZYQXgtUmdycnBDXzVXeVprSGhKcnBzWmNtTUMxRW9Od19pUTd3Vktwc2lLNmV1bDh3YlJtSXFIRGNjWFFIVEJkenZqUlVDYl9iOFZuOW9FUWhlZDdOT192b1dCR1hTVXlrTkZwNXRxLUVrc2NzckVJZGF1RjlBZnk3cGZxTkjSAdYCQVVfeXFMTVpKSjBmV0tIXzFQZUJFYXBLeTdCU0VIOTFjN0FOalRBRTFuZjAzWjNJRnJ3ZlJPOFhNUFdHUURuYzRRSHFFcFl5RjZaaExET1gxemN6ZWJCZG1KZ0NUeGc2X1NxYU1obGNLRUthakFOZUx0Rm9lbmhaczVXN2RZcTFDTnQxdUFEREFkbU9SQzdfUDl5Z24xVTF6Z1gxTUF6TkVnckVCaXMwSGZTUnY2Y05mUTc2M1dTNmJvaEZSLWhKbWF3amZMWWlIVjdlOHNrS2poYUUwbllKLUdUMVNLZmRTRENjZGx6czgzQjVQb3ZUQ1ZOS2lrMnNnbkU0OENuRzdSMUh1WHNuZDl6R0F0MkRzSU1zblRVdGRScTAzdWo2OGhSZnk2TEI4WVNveTI2MXgzY3ExcjJEWXBoc3o1TlVJYVE2NkhGeS1KUFhOWlVILUN2ay1R?oc=5
+  lang: en
+  snippet: ' In 2013, Bryan Cranston finished a 2,450-square-foot net-zero beach house in Ventura County with a rooftop &nbsp;&nbsp; The Economic Times '
+  relevance: 0
+  decision: pending
+  found_by: '"Nils Kok" Maastricht'
