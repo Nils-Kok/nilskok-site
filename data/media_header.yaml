@@ -2,6 +2,11 @@
 use: 0
 photo: {file: portrait-studio-2023-wide, alt: "Portrait of Nils Kok in a tweed jacket, holding a coffee cup, against a white background", focus: "70% 30%", tone: light, credit: "Photo: Maastricht University"}
 headlines:
+  - text: "I wish I could say 2027 will be heaven, but we will have to be patient"
+    lang: en
+    source: IPE Real Assets
+    date: 2026-12-21
+    url: https://realassets.ipe.com/analysis/outlook-2027-caution-reigns-as-real-estate-braces-for-ongoing-uncertainty/10139850.article
   - text: "Of course the investment value of Dutch homes is going down"
     lang: en
     gloss: "Translated from Dutch: “Natuurlijk gaat beleggingswaarde Nederlandse woningen naar beneden”"
